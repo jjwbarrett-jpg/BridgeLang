@@ -1,0 +1,1041 @@
+wire_token,label,tier,category,meaning,examples
+t1.comm.intent.001,intent.an_acknowledgment,1,comm.intent,An acknowledgment of truth or correctness in response to a statement.,yes|correct|indeed
+t1.comm.intent.002,intent.a_verbal,1,comm.intent,A verbal signal of permission or acceptance.,okay|alright|fine
+t1.comm.intent.003,intent.a_ceremonial,1,comm.intent,A ceremonial or religious expression of communal agreement.,amen|so be it|truly
+t1.comm.intent.004,intent.an_enthusiastic,1,comm.intent,An enthusiastic confirmation showing strong alignment.,absolutely|definitely|for sure
+t1.comm.intent.005,intent.polite_or,1,comm.intent,Polite or passive agreement given without objection.,sure|if you say so|fair enough
+t1.comm.intent.006,intent.acceptance_of,1,comm.intent,Acceptance of a proposed idea or plan.,sounds good|works for me|I agree
+t1.comm.intent.007,intent.an_implicit,1,comm.intent,An implicit agreement expressed through non-resistance.,fine|whatever|as you wish
+t1.comm.intent.008,intent.supportive_affirmation,1,comm.intent,Supportive affirmation of a prior statement.,that’s right|exactly|you got it
+t1.comm.intent.009,intent.a_formal,1,comm.intent,A formal statement of approval or authorization.,approved|endorsed|sanctioned
+t1.comm.intent.010,intent.colloquial_or,1,comm.intent,Colloquial or slang expression of agreement.,yup|uh-huh|word
+t1.comm.intent.011,intent.an_utterance,1,comm.intent,An utterance of mutual understanding or recognition of a shared point.,we’re on the same page|makes sense|understood
+t1.comm.intent.012,intent.spoken_alignment,1,comm.intent,Spoken alignment with a group's consensus or decision.,we all agree|unanimous|consensus
+t1.comm.intent.013,intent.repetition_of,1,comm.intent,Repetition of another’s words to affirm alignment.,echo|same|likewise
+t1.comm.intent.014,intent.a_nonverbal,1,comm.intent,A nonverbal or minimal response signaling affirmation.,nod|mhmm|gesture
+t1.comm.intent.015,intent.a_legal,1,comm.intent,A legal or official confirmation of truth or commitment.,affirm|verify|attest
+t1.comm.intent.016,intent.sincere_validation,1,comm.intent,Sincere validation of someone else's statement or presence.,valid|true|respected
+t1.comm.intent.017,intent.shared_emotional,1,comm.intent,Shared emotional agreement or harmony with someone’s feeling.,I feel you|resonate|with you
+t1.comm.intent.018,intent.acceptance_of,1,comm.intent,Acceptance of shared responsibility or collaborative input.,co-sign|joint decision|agreed effort
+t1.comm.intent.019,intent.quick_vocal,1,comm.intent,Quick vocal expression to keep conversational flow positive.,yeah|gotcha|right on
+t1.comm.intent.020,intent.social_or,1,comm.intent,Social or cultural idioms expressing strong affirmative energy.,bet|say less|it’s on
+t1.comm.intent.021,intent.soft_or,1,comm.intent,Soft or informal verbal agreement to reduce tension.,sure thing|no worries|we cool
+t1.comm.intent.022,intent.repeating_a,1,comm.intent,Repeating a known truth to signal loyalty or alignment.,real talk|preach|true that
+t1.comm.intent.023,intent.vocally_confirming,1,comm.intent,Vocally confirming readiness or compliance.,ready|in position|standing by
+t1.comm.intent.024,intent.word_or,1,comm.intent,Word or gesture reinforcing alliance or commitment.,solid|locked in|ride with you
+t1.comm.intent.025,intent.colloquial_acceptance,1,comm.intent,Colloquial acceptance of one’s fate or the inevitable.,it is what it is|fair enough|let it be
+t1.comm.intent.026,intent.cheerful_affirmation,1,comm.intent,Cheerful affirmation in response to good news or suggestion.,awesome|sweet|cool
+t1.comm.intent.027,intent.polite_or,1,comm.intent,Polite or neutral agreement used in professional settings.,noted|understood|affirmative
+t1.comm.intent.028,intent.acknowledging_alignment,1,comm.intent,Acknowledging alignment in thought or belief system.,same here|agreed|I think so too
+t1.comm.intent.029,intent.supportive_repetition,1,comm.intent,Supportive repetition to show encouragement.,you got this|yes you can|keep going
+t1.comm.intent.030,intent.choral_or,1,comm.intent,Choral or group repetition used in rituals or protest.,we agree|together|in unity
+t1.comm.intent.031,intent.quick_affirming,1,comm.intent,"Quick, affirming exclamation used in digital/text settings.",👍|✅|💯
+t1.comm.intent.032,intent.linguistic_mirroring,1,comm.intent,Linguistic mirroring to build social rapport.,me too|same here|I was just thinking that
+t1.comm.intent.033,intent.agreement_through,1,comm.intent,Agreement through shared values or ethics.,morally aligned|principled|with integrity
+t1.comm.intent.034,intent.reluctant_agreement,1,comm.intent,Reluctant agreement under social or emotional pressure.,I guess|if I must|okay then
+t1.comm.intent.035,intent.celebratory_affirmation,1,comm.intent,Celebratory affirmation showing success or excitement.,nailed it|done deal|let’s go
+t1.comm.intent.036,intent.agreement_through,1,comm.intent,Agreement through symbolic action rather than speech.,handshake|nod|fist bump
+t1.comm.intent.037,intent.encoded_or,1,comm.intent,Encoded or in-group phrase for collective assent.,one voice|on code|we move
+t1.comm.intent.038,intent.verbal_cue,1,comm.intent,Verbal cue indicating alignment with rules or expectations.,check|on point|according to plan
+t1.comm.intent.039,intent.spiritual_or,1,comm.intent,Spiritual or energetic affirmation of presence or truth.,so mote it be|spirit agrees|amen-rah
+t1.comm.intent.040,intent.refrain_indicating,1,comm.intent,Refrain indicating approval of the current topic or direction.,go on|I’m listening|continue
+t1.comm.intent.041,intent.affirming_another,1,comm.intent,Affirming another’s action or performance with approval.,good job|well done|respect
+t1.comm.intent.042,intent.simple_repetition,1,comm.intent,Simple repetition of agreement to maintain momentum.,right|true|yeah yeah
+t1.comm.intent.043,intent.sincere_acceptance,1,comm.intent,"Sincere acceptance of another’s truth, even if unshared.",I hear you|I can see that|makes sense to you
+t1.comm.intent.044,intent.quick_digital,1,comm.intent,Quick digital shorthand for confirmation.,k|ok|roger
+t1.comm.intent.045,intent.formal_language,1,comm.intent,Formal language of contractual or legal agreement.,hereby agree|contracted|stipulated
+t1.comm.intent.046,intent.verbal_alignment,1,comm.intent,Verbal alignment with a shared emotional state.,right there with you|same vibes|I know the feeling
+t1.comm.intent.047,intent.supportive_approval,1,comm.intent,Supportive approval of a plan or method.,solid plan|that’ll work|go ahead
+t1.comm.intent.048,intent.an_offering,1,comm.intent,An offering of unity during challenge or tension.,we got this|together|not alone
+t1.comm.intent.049,intent.echoing_the,1,comm.intent,Echoing the finality or closure of a decision.,it’s settled|done|case closed
+t1.comm.intent.050,intent.cultural_slang,1,comm.intent,Cultural slang for expressing agreement with style or emphasis.,facts|say less|that part
+t1.comm.intent.051,intent.expressing_trust,1,comm.intent,Expressing trust in another’s judgment or opinion.,I trust you|go for it|your call
+t1.comm.intent.052,intent.simple_utterance,1,comm.intent,Simple utterance to agree without deep engagement.,mhmm|yeah|uh-huh
+t1.comm.intent.053,intent.spoken_commitment,1,comm.intent,Spoken commitment to future action in agreement.,count me in|I’m down|let’s do it
+t1.comm.intent.054,intent.nostalgic_or,1,comm.intent,Nostalgic or historical agreement based on shared past.,like old times|remember?|always been like that
+t1.comm.intent.055,intent.alignment_with,1,comm.intent,Alignment with ethical or moral standards.,just|fair|right thing
+t1.comm.intent.056,intent.consent_granted,1,comm.intent,Consent granted in private or discreet tone.,if you want|go ahead|I’m fine with that
+t1.comm.intent.057,intent.shared_agreement,1,comm.intent,Shared agreement reinforced by tradition or culture.,as always|our way|the usual
+t1.comm.intent.058,intent.agreement_stated,1,comm.intent,Agreement stated in the form of encouragement.,do it!|go for it|you should
+t1.comm.intent.059,intent.submission_to,1,comm.intent,Submission to a larger will or majority.,as decided|majority rules|I’ll follow
+t1.comm.intent.060,intent.grudging_or,1,comm.intent,Grudging or weary expression of agreement.,fine|whatever|if it gets it done
+t1.comm.intent.061,intent.silent_or,1,comm.intent,Silent or implied agreement without words.,eye contact|quiet nod|unspoken
+t1.comm.intent.062,intent.marking_a,1,comm.intent,Marking a threshold of commitment to agreement.,I’m in|from now on|I commit
+t1.comm.intent.063,intent.agreement_based,1,comm.intent,Agreement based on strategic alignment.,aligned|in sync|on mission
+t1.comm.intent.064,intent.vocally_confirming,1,comm.intent,Vocally confirming shared purpose or cause.,same goal|for the mission|with purpose
+t1.comm.intent.065,intent.expression_of,1,comm.intent,Expression of complete agreement across all points.,100%|no doubt|totally
+t1.comm.intent.066,intent.personal_affirmation,1,comm.intent,Personal affirmation of identity or experience.,that’s me|I do too|same story
+t1.comm.intent.067,intent.relational_agreement,1,comm.intent,Relational agreement showing deference or support.,you lead|I got you|back you up
+t1.comm.intent.068,intent.phrasing_that,1,comm.intent,Phrasing that confirms agreement based on logic or reason.,"makes sense|logically, yes|follows"
+t1.comm.intent.069,intent.phrase_indicating,1,comm.intent,Phrase indicating agreement without emotional attachment.,noted|confirmed|acknowledged
+t1.comm.intent.070,intent.energetic_approval,1,comm.intent,Energetic approval used to rally or affirm group energy.,let’s go!|hell yeah|bring it
+t1.comm.intent.071,intent.soft_encouragement,1,comm.intent,Soft encouragement through affirmation.,go ahead|you got this|no problem
+t1.comm.intent.072,intent.delayed_but,1,comm.intent,Delayed but clear expression of support or consent.,on second thought|okay then|I’m with it
+t1.comm.intent.073,intent.affirmation_given,1,comm.intent,Affirmation given through shared humor or play.,"you crazy|right?!|I know, right?"
+t1.comm.intent.074,intent.spoken_recognition,1,comm.intent,Spoken recognition of shared identity or struggle.,same boat|I know|with you
+t1.comm.intent.075,intent.simple_assent,1,comm.intent,Simple assent used to maintain peace or flow.,okay|sure|you’re right
+t1.comm.intent.076,intent.professional_confirmation,1,comm.intent,Professional confirmation using workplace jargon.,copied|roger that|in sync
+t1.comm.intent.077,intent.minimal_but,1,comm.intent,Minimal but clear cue to proceed.,go|do it|execute
+t1.comm.intent.078,intent.agreement_issued,1,comm.intent,Agreement issued by silence or absence of protest.,no objection|consent by silence|all clear
+t1.comm.intent.079,intent.repetitive_echo,1,comm.intent,Repetitive echo used in ceremonial or liturgical agreement.,amen|so be it|thus it is
+t1.comm.intent.080,intent.spoken_signal,1,comm.intent,Spoken signal of willingness to accept change.,let’s do it|I’m ready|bring it on
+t1.comm.intent.081,intent.commitment_through,1,comm.intent,Commitment through repeated affirmation over time.,still with you|as always|unchanged
+t1.comm.intent.082,intent.summative_approval,1,comm.intent,Summative approval of a completed idea or act.,that’s it|exactly|done right
+t1.comm.intent.083,intent.harmonizing_vocal,1,comm.intent,Harmonizing vocal phrase that reflects group unity.,together|one|unified
+t1.comm.intent.084,intent.rapid_agreement,1,comm.intent,Rapid agreement expressed digitally.,✅|same
+t1.comm.intent.085,intent.verbal_pact,1,comm.intent,Verbal pact or statement of shared commitment.,deal|agreement|count me in
+t1.comm.intent.086,intent.coded_agreement,1,comm.intent,Coded agreement used in insider groups.,green light|thumbs up|good to go
+t1.comm.intent.087,intent.playful_or,1,comm.intent,Playful or sarcastic alignment used for levity.,"sure thing, boss|as you wish|totally (not)"
+t1.comm.intent.088,intent.agreement_reinforced,1,comm.intent,Agreement reinforced by body language cues.,raised eyebrows|tilt head|soft smile
+t1.comm.intent.089,intent.respectful_verbal,1,comm.intent,Respectful verbal signal of support.,with respect|yes sir|yes ma’am
+t1.comm.intent.090,intent.creative_or,1,comm.intent,Creative or poetic phrase affirming shared reality.,spoken into being|we breathe the same air|truth shared
+t1.comm.intent.091,intent.digital_or,1,comm.intent,Digital or emoji-based signs of alignment.,🙌|🔥|👌
+t1.comm.intent.092,intent.summarized_signal,1,comm.intent,Summarized signal of long-term agreement.,as always|still true|never changed
+t1.comm.intent.093,intent.affirmation_using,1,comm.intent,Affirmation using irony or reverse emphasis.,"yeah, *sure*|right...|totally"
+t1.comm.intent.094,intent.sudden_alignment,1,comm.intent,Sudden alignment after new understanding.,ohhh|I see|you’re right
+t1.comm.intent.095,intent.multilingual_or,1,comm.intent,Multilingual or cross-cultural affirmatives.,sí|hai|da
+t1.comm.intent.096,intent.colloquial_signal,1,comm.intent,Colloquial signal of unity or allegiance.,we locked in|I got you|we ride
+t1.comm.intent.097,intent.soft_whisper,1,comm.intent,Soft whisper or echo of agreement.,yep|yeah|mmm
+t1.comm.intent.098,intent.agreement_through,1,comm.intent,Agreement through symbolic timing or rhythm.,beat drop|cue|on time
+t1.comm.intent.099,intent.agreement_used,1,comm.intent,"Agreement used in ritual, practice, or mantra.",truth|namaste|let it be
+t1.comm.intent.100,intent.intentional_verbal,1,comm.intent,"Intentional, verbal acceptance of current reality.",I accept|it’s true|this is real
+t1.comm.intent.101,intent.a_rejection,1,comm.intent,A rejection of truth or accuracy in response to a statement or claim.,no|wrong|false
+t1.comm.intent.102,intent.a_verbal,1,comm.intent,A verbal expression used to refute an accusation or assumption.,never|I didn’t|that’s not true
+t1.comm.intent.103,intent.the_act,1,comm.intent,The act of declining an offer or suggestion.,no thanks|I’ll pass|not interested
+t1.comm.intent.104,intent.complete_dismissal,1,comm.intent,"Complete dismissal of an idea, often emphatic.",absolutely not|no way|not a chance
+t1.comm.intent.105,intent.expression_of,1,comm.intent,Expression of opposition or contradiction to another’s view.,disagree|not quite|on the contrary
+t1.comm.intent.106,intent.a_denial,1,comm.intent,A denial based on lack of evidence or belief.,I doubt it|unproven|unlikely
+t1.comm.intent.107,intent.negation_of,1,comm.intent,Negation of a prior statement or assumption.,scratch that|never mind|cancel that
+t1.comm.intent.108,intent.casual_denial,1,comm.intent,Casual denial to maintain social harmony.,nah|not really|I don’t think so
+t1.comm.intent.109,intent.formal_or,1,comm.intent,Formal or legal contradiction of a claim.,refute|contest|deny under oath
+t1.comm.intent.110,intent.nonverbal_cues,1,comm.intent,Nonverbal cues of disagreement or rejection.,head shake|crossed arms|turned away
+t1.comm.intent.111,intent.denial_conveyed,1,comm.intent,Denial conveyed through silence or withholding acknowledgment.,(no response)|ignored|turned away
+t1.comm.intent.112,intent.philosophical_or,1,comm.intent,Philosophical or abstract negation of reality or state.,void|null|not-being
+t1.comm.intent.113,intent.negation_through,1,comm.intent,Negation through irony or sarcastic contradiction.,"yeah, right|sure|totally not"
+t1.comm.intent.114,intent.colloquial_or,1,comm.intent,Colloquial or playful expression of disagreement.,nah|nope|don’t think so
+t1.comm.intent.115,intent.firm_denial,1,comm.intent,Firm denial used in professional or legal contexts.,objection|denied|overruled
+t1.comm.intent.116,intent.vocalization_used,1,comm.intent,Vocalization used to block or interrupt agreement.,no no|wait|hold up
+t1.comm.intent.117,intent.denial_based,1,comm.intent,Denial based on moral or ethical stance.,unacceptable|immoral|wrong
+t1.comm.intent.118,intent.symbolic_or,1,comm.intent,Symbolic or ritualistic form of negation.,banished|cast out|excluded
+t1.comm.intent.119,intent.negation_by,1,comm.intent,Negation by reversal or undoing of previous action.,revoke|undo|take back
+t1.comm.intent.120,intent.lack_of,1,comm.intent,Lack of validation or confirmation.,uncertain|unverified|unconfirmed
+t1.comm.intent.121,intent.rejection_based,1,comm.intent,Rejection based on logic or reasoning.,illogical|doesn’t follow|not valid
+t1.comm.intent.122,intent.denial_based,1,comm.intent,Denial based on authority or social role.,not authorized|unauthorized|not allowed
+t1.comm.intent.123,intent.gentle_or,1,comm.intent,Gentle or hesitant denial used to soften rejection.,maybe not|not today|not really
+t1.comm.intent.124,intent.noncommittal_refusal,1,comm.intent,Noncommittal refusal without explanation.,I’d rather not|pass|not now
+t1.comm.intent.125,intent.formal_refutation,1,comm.intent,Formal refutation of ideology or worldview.,denounce|repudiate|reject
+t1.comm.intent.126,intent.denial_tied,1,comm.intent,Denial tied to emotional resistance or fear.,I can’t|not ready|too much
+t1.comm.intent.127,intent.negation_as,1,comm.intent,Negation as a coping or defense mechanism.,didn’t happen|don’t believe it|that’s not me
+t1.comm.intent.128,intent.contradiction_based,1,comm.intent,Contradiction based on firsthand experience.,I was there|not what I saw|wrong memory
+t1.comm.intent.129,intent.group_level,1,comm.intent,Group-level rejection or cancellation.,veto|strike down|blacklisted
+t1.comm.intent.130,intent.a_philosophical,1,comm.intent,A philosophical negation of fixed meaning.,nonduality|emptiness|not-self
+t1.comm.intent.131,intent.firm_stand,1,comm.intent,Firm stand against endorsement or participation.,count me out|not part of that|opposed
+t1.comm.intent.132,intent.negation_through,1,comm.intent,Negation through retraction or withdrawal.,retract|pull back|remove
+t1.comm.intent.133,intent.linguistic_or,1,comm.intent,Linguistic or cultural signals of disagreement.,nuh-uh|eh|tsk
+t1.comm.intent.134,intent.symbolic_denial,1,comm.intent,Symbolic denial used in dream or altered states.,disappear|dissolve|voided
+t1.comm.intent.135,intent.negation_by,1,comm.intent,Negation by substitution with opposite.,invert|reverse|flip
+t1.comm.intent.136,intent.political_or,1,comm.intent,Political or ideological contradiction.,resist|oppose|boycott
+t1.comm.intent.137,intent.coded_or,1,comm.intent,Coded or polite denial used in diplomacy.,we’ll see|perhaps not|unfortunate
+t1.comm.intent.138,intent.casual_withdrawal,1,comm.intent,Casual withdrawal from agreement or plan.,I’m out|change of mind|no longer
+t1.comm.intent.139,intent.spiritual_or,1,comm.intent,Spiritual or metaphysical negation of identity.,egoless|not-self|beyond form
+t1.comm.intent.140,intent.denial_using,1,comm.intent,Denial using historical or comparative framing.,not like before|no longer|unlike them
+t1.comm.intent.141,intent.reductive_denial,1,comm.intent,Reductive denial of complexity or nuance.,just wrong|makes no sense|oversimplified
+t1.comm.intent.142,intent.parental_or,1,comm.intent,Parental or authoritarian negation.,no means no|stop|don’t
+t1.comm.intent.143,intent.scientific_rejection,1,comm.intent,Scientific rejection based on falsification.,refuted|invalid|disproven
+t1.comm.intent.144,intent.cultural_or,1,comm.intent,Cultural or generational difference expressed as negation.,not my thing|back in my day|we don’t do that
+t1.comm.intent.145,intent.expressive_denial,1,comm.intent,Expressive denial tied to personal boundary.,stop|don’t touch|that’s enough
+t1.comm.intent.146,intent.negation_rooted,1,comm.intent,Negation rooted in superstition or taboo.,unspeakable|don’t name it|not to be done
+t1.comm.intent.147,intent.denial_of,1,comm.intent,Denial of identity or relational tie.,not family|we’re nothing|I don’t know them
+t1.comm.intent.148,intent.rhetorical_negation,1,comm.intent,Rhetorical negation used to redirect or obscure.,let’s not go there|not the point|irrelevant
+t1.comm.intent.149,intent.denial_as,1,comm.intent,Denial as a form of protective denialism.,fake news|conspiracy|made up
+t1.comm.intent.150,intent.negation_based,1,comm.intent,Negation based in existential skepticism.,meaningless|pointless|what’s the use
+t1.comm.intent.151,intent.playful_contradiction,1,comm.intent,Playful contradiction or teasing refusal.,nah fam|nope!|not today
+t1.comm.intent.152,intent.disengagement_or,1,comm.intent,Disengagement or withdrawal masked as indifference.,don’t care|whatever|meh
+t1.comm.intent.153,intent.tactical_negation,1,comm.intent,Tactical negation to protect a strategy or secret.,classified|can’t say|not now
+t1.comm.intent.154,intent.erasure_or,1,comm.intent,Erasure or denial through systemic exclusion.,silenced|omitted|censored
+t1.comm.intent.155,intent.metaphoric_or,1,comm.intent,Metaphoric or symbolic negation via inversion.,shadow|anti|dark twin
+t1.comm.intent.156,intent.negation_using,1,comm.intent,Negation using digital or software terminology.,404|null|access denied
+t1.comm.intent.157,intent.denial_of,1,comm.intent,Denial of existence or realness.,not real|imaginary|fabricated
+t1.comm.intent.158,intent.negation_expressed,1,comm.intent,Negation expressed through extreme skepticism.,prove it|highly doubtful|sus
+t1.comm.intent.159,intent.obscure_or,1,comm.intent,Obscure or veiled language signaling negation.,not quite|we’ll revisit|in review
+t1.comm.intent.160,intent.loud_or,1,comm.intent,Loud or forceful rejection of a person or claim.,liar|untrue|falsehood
+t1.comm.intent.161,intent.contrarian_expression,1,comm.intent,Contrarian expression of denial to disrupt consensus.,devil’s advocate|maybe not|other side
+t1.comm.intent.162,intent.existential_negation,1,comm.intent,Existential negation of narrative or story.,myth|illusion|no plot
+t1.comm.intent.163,intent.negation_of,1,comm.intent,Negation of control or access.,locked out|denied|blocked
+t1.comm.intent.164,intent.negation_driven,1,comm.intent,Negation driven by envy or resentment.,undeserved|not fair|why them
+t1.comm.intent.165,intent.logical_contradiction,1,comm.intent,Logical contradiction that negates a premise.,self-defeating|inconsistent|contradictory
+t1.comm.intent.166,intent.spiritual_distancing,1,comm.intent,Spiritual distancing from an idea or state.,unclean|not divine|no light
+t1.comm.intent.167,intent.repetition_of,1,comm.intent,Repetition of negation to emphasize intensity.,no no no|absolutely not|never ever
+t1.comm.intent.168,intent.coded_slang,1,comm.intent,Coded slang for hidden or implied denial.,nah fr|stop playin|you wild
+t1.comm.intent.169,intent.simple_pause,1,comm.intent,Simple pause or stall instead of agreement.,wait|hold on|let’s pause
+t1.comm.intent.170,intent.negation_via,1,comm.intent,Negation via euphemism or softened language.,not ideal|unfavorable|less than great
+t1.comm.intent.171,intent.contradiction_masked,1,comm.intent,Contradiction masked as curiosity or questioning.,are you sure?|really?|how do you know?
+t1.comm.intent.172,intent.internal_denial,1,comm.intent,Internal denial used to cope with trauma or grief.,can’t believe it|no way|still in shock
+t1.comm.intent.173,intent.legal_or,1,comm.intent,Legal or procedural statement of denial.,not guilty|motion denied|dismissed
+t1.comm.intent.174,intent.refusal_masked,1,comm.intent,Refusal masked as deferral or delay.,not now|maybe later|hold off
+t1.comm.intent.175,intent.existential_or,1,comm.intent,Existential or nihilistic refusal to participate.,opt out|pass|not playing
+t1.comm.intent.176,intent.verbal_distancing,1,comm.intent,Verbal distancing from association or responsibility.,not mine|don’t blame me|that’s on them
+t1.comm.intent.177,intent.absolute_negation,1,comm.intent,Absolute negation through metaphysical boundary.,never was|beyond reach|out of time
+t1.comm.intent.178,intent.refusal_couched,1,comm.intent,Refusal couched in politeness or formality.,with regret|respectfully decline|not at this time
+t1.comm.intent.179,intent.negation_via,1,comm.intent,Negation via silence or omission in writing.,[redacted]|[omitted]|[blank]
+t1.comm.intent.180,intent.symbolic_reversal,1,comm.intent,Symbolic reversal of affirmation.,not so|inverted|negated
+t1.comm.intent.181,intent.philosophical_negation,1,comm.intent,Philosophical negation through paradox.,everything is nothing|dark light|truth is lie
+t1.comm.intent.182,intent.factual_denial,1,comm.intent,Factual denial based on contradictory data.,inconsistent|contradicted|debunked
+t1.comm.intent.183,intent.withholding_consent,1,comm.intent,Withholding consent or endorsement.,didn’t agree|not signed|refused
+t1.comm.intent.184,intent.negation_as,1,comm.intent,Negation as an act of spiritual purification.,cast out|let go|banish
+t1.comm.intent.185,intent.active_rebuttal,1,comm.intent,Active rebuttal in debate or discussion.,counter|rebut|challenge
+t1.comm.intent.186,intent.reversal_of,1,comm.intent,Reversal of commitment or loyalty.,defect|turncoat|withdraw
+t1.comm.intent.187,intent.negation_expressed,1,comm.intent,Negation expressed through comparative exclusion.,not like them|unlike|different
+t1.comm.intent.188,intent.simple_curt,1,comm.intent,"Simple, curt, or blunt refusal.",no|stop|don’t
+t1.comm.intent.189,intent.withdrawal_of,1,comm.intent,Withdrawal of belief or faith.,lost faith|don’t believe|fallen away
+t1.comm.intent.190,intent.visual_or,1,comm.intent,Visual or graphic indicator of negation.,🚫|❌|✖
+t1.comm.intent.191,intent.semantic_or,1,comm.intent,Semantic or grammatical negation.,not|never|no longer
+t1.comm.intent.192,intent.rejection_based,1,comm.intent,Rejection based on memory or evidence.,not how I remember|doesn’t add up|false memory
+t1.comm.intent.193,intent.denial_for,1,comm.intent,Denial for protection of another.,wasn’t them|I did it|cover
+t1.comm.intent.194,intent.negation_via,1,comm.intent,Negation via redirection to another topic.,off-topic|irrelevant|moving on
+t1.comm.intent.195,intent.negation_through,1,comm.intent,Negation through mocking or parody.,mock|sarcasm|meme
+t1.comm.intent.196,intent.refusal_due,1,comm.intent,Refusal due to ethical or moral disagreement.,I can’t do that|not right|against my values
+t1.comm.intent.197,intent.indecision_or,1,comm.intent,Indecision or withdrawal due to uncertainty.,not sure|undecided|still thinking
+t1.comm.intent.198,intent.passive_aggressive,1,comm.intent,Passive-aggressive denial or resistance.,if you say so|whatever|sure (not)
+t1.comm.intent.199,intent.negation_of,1,comm.intent,Negation of time or timing relevance.,not yet|too late|never again
+t1.comm.intent.200,intent.complete_metaphysical,1,comm.intent,Complete metaphysical denial of identity or being.,not me|I am not|no self
+t2.object.structure.001,structure.a_verbal,2,object.structure,A verbal declaration of personal ownership or possession.,mine|belongs to me|I own it
+t2.object.structure.002,structure.an_indication,2,object.structure,An indication of legal or formal possession.,title|deed|licensed to
+t2.object.structure.003,structure.informal_or,2,object.structure,Informal or colloquial claim to a shared object or experience.,my turn|dibs|called it
+t2.object.structure.004,structure.possessive_pronoun,2,object.structure,Possessive pronoun forms to signal association.,my|his|her
+t2.object.structure.005,structure.expressions_of,2,object.structure,Expressions of familial or emotional belonging.,my family|my love|my people
+t2.object.structure.006,structure.spiritual_or,2,object.structure,Spiritual or sacred form of possession or guardianship.,entrusted|watched over|in my care
+t2.object.structure.007,structure.cultural_or,2,object.structure,"Cultural or ancestral claim to land, name, or history.",our land|our heritage|rightful
+t2.object.structure.008,structure.digital_or,2,object.structure,Digital or virtual ownership.,my account|logged in|NFT
+t2.object.structure.009,structure.gestures_or,2,object.structure,Gestures or nonverbal signals of claim.,hand on object|standing over|protective stance
+t2.object.structure.010,structure.business_or,2,object.structure,Business or economic language of ownership.,stakeholder|proprietor|invested in
+t2.object.structure.011,structure.possessive_control,2,object.structure,Possessive control over knowledge or ideas.,my theory|our framework|his concept
+t2.object.structure.012,structure.exclusive_rights,2,object.structure,Exclusive rights to use or access.,exclusive|private|access granted
+t2.object.structure.013,structure.possession_asserted,2,object.structure,Possession asserted through symbolic naming.,named after|eponymous|my namesake
+t2.object.structure.014,structure.language_that,2,object.structure,Language that indicates having a role or responsibility.,I manage|under my watch|in charge of
+t2.object.structure.015,structure.spoken_bond,2,object.structure,Spoken bond or attachment to something abstract.,my truth|my vision|my story
+t2.object.structure.016,structure.possessive_used,2,object.structure,Possessive used in storytelling to assert identity.,my journey|my destiny|my dream
+t2.object.structure.017,structure.language_indicating,2,object.structure,Language indicating possession via inheritance.,passed down|legacy|heirloom
+t2.object.structure.018,structure.possession_demonstrated,2,object.structure,Possession demonstrated through emotional attachment.,can’t let go|I need it|means the world
+t2.object.structure.019,structure.collective_ownership,2,object.structure,Collective ownership language used in organizations.,our team|we own this|shared mission
+t2.object.structure.020,structure.territorial_claim,2,object.structure,Territorial claim or boundary declaration.,my space|stay out|this is ours
+t2.object.structure.021,structure.use_of,2,object.structure,Use of branding or labeling to mark possession.,my logo|tagged|marked as mine
+t2.object.structure.022,structure.verbal_assertion,2,object.structure,Verbal assertion of exclusivity or loyalty.,all mine|spoken for|claimed
+t2.object.structure.023,structure.possession_framed,2,object.structure,Possession framed through relational language.,my friend|his partner|her mentor
+t2.object.structure.024,structure.expressions_of,2,object.structure,Expressions of dominion or authority.,rule over|command|own it
+t2.object.structure.025,structure.language_suggesting,2,object.structure,Language suggesting emotional or romantic claim.,my love|taken|spoken for
+t2.object.structure.026,structure.financial_or,2,object.structure,Financial or transactional ownership language.,purchased|paid for|investment
+t2.object.structure.027,structure.coded_phrases,2,object.structure,Coded phrases of possession in digital culture.,mine IRL|locked in|owned
+t2.object.structure.028,structure.possession_through,2,object.structure,Possession through design or creative origin.,my design|creator of|made by
+t2.object.structure.029,structure.possession_of,2,object.structure,Possession of intangible concepts like time or memory.,my moment|my memory|my time
+t2.object.structure.030,structure.possessive_use,2,object.structure,Possessive use in mentorship or stewardship.,my student|under my wing|guided by me
+t2.object.structure.031,structure.symbolic_declaration,2,object.structure,Symbolic declaration of shared custody or rights.,jointly held|co-owned|shared
+t2.object.structure.032,structure.possession_rooted,2,object.structure,Possession rooted in protection or guardianship.,watch over|keep safe|mine to protect
+t2.object.structure.033,structure.possession_communicated,2,object.structure,Possession communicated through legal constraints.,copyright|patented|owned by law
+t2.object.structure.034,structure.possessive_expressions,2,object.structure,Possessive expressions based in spiritual belief.,gifted to me|entrusted|sacred to me
+t2.object.structure.035,structure.emphatic_possession,2,object.structure,Emphatic possession via repetition or emphasis.,mine mine mine|all mine|truly mine
+t2.object.structure.036,structure.possessive_language,2,object.structure,Possessive language rooted in scarcity or fear.,only one|I can’t lose it|all I have
+t2.object.structure.037,structure.possession_indicated,2,object.structure,Possession indicated through digital permissions.,admin|has access|controlled by
+t2.object.structure.038,structure.territoriality_expressed,2,object.structure,Territoriality expressed through instinct or behavior.,mine!|claimed|territory
+t2.object.structure.039,structure.possession_expressed,2,object.structure,Possession expressed in a mythic or archetypal tone.,chosen one|gifted heir|holder of
+t2.object.structure.040,structure.possessive_control,2,object.structure,Possessive control in a linguistic or rhetorical domain.,my language|my voice|my story
+t2.object.structure.041,structure.possession_claimed,2,object.structure,Possession claimed through emotional labor or time.,I earned this|put in the work|mine through effort
+t2.object.structure.042,structure.rhetorical_framing,2,object.structure,Rhetorical framing of ideas as personal constructs.,my understanding|my framework|I coined that
+t2.object.structure.043,structure.possessive_tone,2,object.structure,Possessive tone in envy or desire.,should be mine|wish I had|rightfully mine
+t2.object.structure.044,structure.expressions_of,2,object.structure,Expressions of possession in artistic or literary works.,my poem|authored by|my lyrics
+t2.object.structure.045,structure.possession_signaled,2,object.structure,Possession signaled through display or curation.,my collection|showcase|personal gallery
+t2.object.structure.046,structure.identity_oriented,2,object.structure,Identity-oriented possession.,my gender|my name|my identity
+t2.object.structure.047,structure.possession_framed,2,object.structure,Possession framed in academic or intellectual contexts.,my thesis|my research|my paper
+t2.object.structure.048,structure.possessive_reframing,2,object.structure,Possessive reframing of shared language.,our word|how we say|this is our way
+t2.object.structure.049,structure.possession_of,2,object.structure,"Possession of titles, roles, or honors.",my title|holder of|I earned it
+t2.object.structure.050,structure.possessive_dynamics,2,object.structure,Possessive dynamics in conflict or power.,take it back|mine now|you stole it
+t2.object.structure.051,structure.symbolic_or,2,object.structure,Symbolic or mythic language for spiritual possession.,my calling|soul-bound|tethered to
+t2.object.structure.052,structure.possessive_use,2,object.structure,Possessive use in claiming digital or AI assets.,my model|my bot|owned node
+t2.object.structure.053,structure.possession_claimed,2,object.structure,Possession claimed in sacrifice or loss.,died for this|gave everything|cost me
+t2.object.structure.054,structure.possession_demonstrated,2,object.structure,Possession demonstrated through ritual or tradition.,handed down|our way|kept alive
+t2.object.structure.055,structure.protective_language,2,object.structure,Protective language of ownership.,not yours|hands off|leave it
+t2.object.structure.056,structure.ownership_through,2,object.structure,Ownership through payment or trade.,bought|exchanged|traded for
+t2.object.structure.057,structure.emotive_or,2,object.structure,Emotive or nostalgic possession of moments.,that was mine|my childhood|my past
+t2.object.structure.058,structure.possession_communicated,2,object.structure,Possession communicated through spatial orientation.,my side|my place|my room
+t2.object.structure.059,structure.possessive_language,2,object.structure,Possessive language in tribal or collective identity.,our clan|our code|our ways
+t2.object.structure.060,structure.spoken_bond,2,object.structure,Spoken bond to cultural or generational memory.,our ancestors|our roots|our legacy
+t2.object.structure.061,structure.possession_indicated,2,object.structure,Possession indicated through custodial role.,caretaker|guardian|steward
+t2.object.structure.062,structure.possessive_orientation,2,object.structure,Possessive orientation to self-identity or essence.,my soul|my center|my being
+t2.object.structure.063,structure.possession_of,2,object.structure,Possession of belief or faith.,my belief|our doctrine|I hold this true
+t2.object.structure.064,structure.symbolic_ownership,2,object.structure,Symbolic ownership of destiny or path.,my journey|my path|I walk this
+t2.object.structure.065,structure.control_over,2,object.structure,Control over one's own time or energy.,my time|my schedule|my rhythm
+t2.object.structure.066,structure.possessive_language,2,object.structure,Possessive language in technology or code environments.,my repo|my script|this commit
+t2.object.structure.067,structure.possessive_framing,2,object.structure,Possessive framing of symbolic authority.,my kingdom|my throne|crown
+t2.object.structure.068,structure.language_of,2,object.structure,Language of contractual or bonded ownership.,bound to|signed over|obligated
+t2.object.structure.069,structure.possession_embedded,2,object.structure,Possession embedded in linguistic expression or dialect.,our slang|how we talk|our tongue
+t2.object.structure.070,structure.possessive_expression,2,object.structure,Possessive expression of agency or authorship.,my idea|my solution|my plan
+t2.object.structure.071,structure.claim_to,2,object.structure,Claim to physical object or territory.,this is mine|my spot|claimed
+t2.object.structure.072,structure.shared_possession,2,object.structure,Shared possession emphasized in community.,our home|we built this|ours
+t2.object.structure.073,structure.possessive_phrasing,2,object.structure,Possessive phrasing in ancestral or tribal naming.,son of|descendant|from the line of
+t2.object.structure.074,structure.possessive_logic,2,object.structure,Possessive logic used in ideology or philosophy.,our truth|my principle|I hold this
+t2.object.structure.075,structure.possession_asserted,2,object.structure,Possession asserted in digital communication.,posted by me|my comment|my thread
+t2.object.structure.076,structure.possessive_control,2,object.structure,Possessive control over emotional states or outcomes.,my peace|my joy|my fault
+t2.object.structure.077,structure.framing_possessions,2,object.structure,Framing possessions in time or space relationships.,of mine|belonging to|in my hands
+t2.object.structure.078,structure.possessive_responsibility,2,object.structure,Possessive responsibility for outcomes.,my fault|I caused this|on me
+t2.object.structure.079,structure.possessive_use,2,object.structure,Possessive use in abstraction or concept ownership.,my logic|our system|his thesis
+t2.object.structure.080,structure.symbolic_ownership,2,object.structure,Symbolic ownership of archetypes or identities.,I am the storm|chosen|bearer
+t2.object.structure.081,structure.possessive_tone,2,object.structure,Possessive tone in legacy or continuation.,my legacy|what I leave|remember me by
+t2.object.structure.082,structure.ownership_of,2,object.structure,Ownership of perspective or viewpoint.,my view|how I see it|from my lens
+t2.object.structure.083,structure.spoken_control,2,object.structure,Spoken control or territory over identity-space.,this is who I am|mine to be|I claim me
+t2.object.structure.084,structure.ownership_through,2,object.structure,Ownership through burden or obligation.,my responsibility|on my shoulders|my duty
+t2.object.structure.085,structure.spoken_attachment,2,object.structure,Spoken attachment in poetic or sacred forms.,my vow|my song|my oath
+t2.object.structure.086,structure.possessive_gesture,2,object.structure,Possessive gesture used in parental or care-taking roles.,my child|in my arms|under my care
+t2.object.structure.087,structure.possessive_identification,2,object.structure,Possessive identification with movements or causes.,my cause|I stand for|ours to fight for
+t2.object.structure.088,structure.spoken_claim,2,object.structure,Spoken claim in heroic or mythic archetypes.,my quest|destined for|chosen
+t2.object.structure.089,structure.possessive_phraseology,2,object.structure,Possessive phraseology in dream or unconscious states.,my dream|in my sleep|vision I saw
+t2.object.structure.090,structure.possessive_in,2,object.structure,Possessive in memory-based narration.,my past|what I remember|back then
+t2.object.structure.091,structure.possession_framed,2,object.structure,Possession framed through agreement or contract.,signed for|in my name|under my rights
+t2.object.structure.092,structure.possessive_constructs,2,object.structure,Possessive constructs in AI or data ownership.,my dataset|my model|my outputs
+t2.object.structure.093,structure.possessive_use,2,object.structure,Possessive use in metaphysical or mystic space.,soul-bound|claimed by light|my aura
+t2.object.structure.094,structure.possession_of,2,object.structure,"Possession of status, label, or designation.",titled|certified|recognized as
+t2.object.structure.095,structure.claim_over,2,object.structure,Claim over energy or effort expended.,I gave this|my effort|blood and sweat
+t2.object.structure.096,structure.possessive_form,2,object.structure,Possessive form in language acquisition or heritage.,my tongue|our words|my first language
+t2.object.structure.097,structure.framing_possession,2,object.structure,Framing possession as a shield or defense.,my boundary|not yours|off limits
+t2.object.structure.098,structure.claim_to,2,object.structure,Claim to symbolic energy or alignment.,my vibe|my essence|I carry this
+t2.object.structure.099,structure.possessive_used,2,object.structure,Possessive used in grief or remembrance.,my loss|still mine|never forget
+t2.object.structure.100,structure.complete_metaphysical,2,object.structure,Complete metaphysical fusion of identity and possession.,I am this|this is me|inseparable
+t1.task.action.001,action.a_basic,1,task.action,A basic action of displacement from one physical location to another.,walk|run|go
+t1.task.action.002,action.movement_initiated,1,task.action,Movement initiated by an internal impulse or desire.,urge|drift|gravitate
+t1.task.action.003,action.a_conscious,1,task.action,A conscious effort to change one’s current state or position.,shift|transition|relocate
+t1.task.action.004,action.kinetic_movement,1,task.action,Kinetic movement used to escape or avoid.,flee|dodge|retreat
+t1.task.action.005,action.rhythmic_or,1,task.action,Rhythmic or patterned movement expressing emotion.,dance|sway|groove
+t1.task.action.006,action.slow_or,1,task.action,Slow or tentative progression toward a goal.,crawl|inch|creep
+t1.task.action.007,action.vertical_motion,1,task.action,Vertical motion indicating rising or ascent.,climb|rise|lift
+t1.task.action.008,action.descent_or,1,task.action,"Descent or lowering action, often intentional.",descend|sink|drop
+t1.task.action.009,action.abrupt_or,1,task.action,Abrupt or erratic movement without clear direction.,jerk|lurch|jolt
+t1.task.action.010,action.circular_or,1,task.action,Circular or looping motion suggesting cycles or return.,spin|orbit|revolve
+t1.task.action.011,action.steady_or,1,task.action,Steady or stable forward progress.,advance|proceed|move ahead
+t1.task.action.012,action.movement_of,1,task.action,"Movement of air, thought, or spirit.",flow|drift|glide
+t1.task.action.013,action.motion_motivated,1,task.action,Motion motivated by urgency or crisis.,rush|charge|scramble
+t1.task.action.014,action.involuntary_or,1,task.action,Involuntary or reactive bodily motion.,flinch|twitch|jerk
+t1.task.action.015,action.repeated_or,1,task.action,Repeated or oscillating movement.,vibrate|shake|bounce
+t1.task.action.016,action.symbolic_or,1,task.action,Symbolic or metaphorical motion in conversation.,move on|progress|get past it
+t1.task.action.017,action.movement_through,1,task.action,Movement through virtual or abstract space.,navigate|scroll|jump to
+t1.task.action.018,action.movement_to,1,task.action,Movement to initiate contact or confrontation.,approach|step to|pull up
+t1.task.action.019,action.gesture_based,1,task.action,Gesture-based motion to communicate intention.,wave|beckon|nod
+t1.task.action.020,action.motion_governed,1,task.action,Motion governed by instinct or ritual.,pounce|circle|mark territory
+t1.task.action.021,action.redirection_or,1,task.action,Redirection or detour from a straight path.,swerve|veer|pivot
+t1.task.action.022,action.symmetrical_or,1,task.action,Symmetrical or mirrored movement.,echo|reflect|duplicate
+t1.task.action.023,action.telekinetic_or,1,task.action,Telekinetic or implied movement of unseen forces.,shifted|drawn|pulled
+t1.task.action.024,action.intentional_stillness,1,task.action,Intentional stillness to resist motion.,freeze|stand firm|hold
+t1.task.action.025,action.repetitive_travel,1,task.action,Repetitive travel back and forth.,commute|shuttle|yo-yo
+t1.task.action.026,action.symbolic_movement,1,task.action,Symbolic movement of mind or perspective.,reframe|shift gears|open up
+t1.task.action.027,action.cultural_expression,1,task.action,Cultural expression through collective movement.,march|parade|demonstrate
+t1.task.action.028,action.playful_or,1,task.action,Playful or nonverbal locomotion.,skip|hop|bounce
+t1.task.action.029,action.exploratory_motion,1,task.action,Exploratory motion into unknown space.,venture|wander|roam
+t1.task.action.030,action.backtracking_or,1,task.action,Backtracking or regression.,retreat|retrace|reverse
+t1.task.action.031,action.motion_rooted,1,task.action,Motion rooted in aggression or attack.,lunge|strike|charge
+t1.task.action.032,action.motion_used,1,task.action,Motion used to repair or adjust.,fix|tweak|readjust
+t1.task.action.033,action.spontaneous_joyful,1,task.action,"Spontaneous, joyful movement.",spin|twirl|jump
+t1.task.action.034,action.movement_constrained,1,task.action,Movement constrained by external force.,drag|pulled|pushed
+t1.task.action.035,action.evasive_motion,1,task.action,Evasive motion to avoid detection.,slip away|duck|vanish
+t1.task.action.036,action.motion_through,1,task.action,Motion through technology or machinery.,scroll|swipe|auto-run
+t1.task.action.037,action.reluctant_or,1,task.action,Reluctant or hesitant movement.,shuffle|hesitate|creep
+t1.task.action.038,action.intentional_forward,1,task.action,Intentional forward advance in status or rank.,level up|ascend|step up
+t1.task.action.039,action.passive_drifting,1,task.action,Passive drifting or lack of direction.,float|wander|meander
+t1.task.action.040,action.grouped_or,1,task.action,Grouped or coordinated collective motion.,mob|herd|swarm
+t1.task.action.041,action.spinning_or,1,task.action,Spinning or twisting motion.,twist|spiral|turn
+t1.task.action.042,action.symbolic_motion,1,task.action,Symbolic motion in storytelling or ritual.,pass through|initiate|cross
+t1.task.action.043,action.moving_across,1,task.action,Moving across time or memory.,flashback|revisit|time jump
+t1.task.action.044,action.physical_movement,1,task.action,Physical movement as self-expression.,pose|gesture|stance
+t1.task.action.045,action.motion_initiated,1,task.action,Motion initiated by external command.,go|move|advance
+t1.task.action.046,action.acceleration_or,1,task.action,Acceleration or rapid increase in motion.,zoom|accelerate|speed up
+t1.task.action.047,action.descent_into,1,task.action,Descent into emotional depth or complexity.,sink in|dive deep|drop
+t1.task.action.048,action.motion_indicating,1,task.action,Motion indicating transition from one realm to another.,cross over|pass through|shift planes
+t1.task.action.049,action.upward_motion,1,task.action,Upward motion with aspiration or inspiration.,ascend|rise|lift
+t1.task.action.050,action.motion_toward,1,task.action,Motion toward union or fusion.,merge|join|blend
+t1.task.action.051,action.motion_symbolizing,1,task.action,Motion symbolizing entry into a protected or sacred space.,enter|step in|cross threshold
+t1.task.action.052,action.winding_or,1,task.action,Winding or labyrinthine movement through complexity.,weave|thread|navigate
+t1.task.action.053,action.delayed_movement,1,task.action,Delayed movement caused by caution or fear.,stall|pause|freeze up
+t1.task.action.054,action.motion_guided,1,task.action,Motion guided by following another’s path or lead.,trail|follow|track
+t1.task.action.055,action.energetic_expressive,1,task.action,"Energetic, expressive motion signaling confidence.",strut|swagger|saunter
+t1.task.action.056,action.movement_reflecting,1,task.action,Movement reflecting uncertainty or indecision.,hover|waffle|shift back
+t1.task.action.057,action.swift_directional,1,task.action,Swift directional change in response to threat.,dart|sidestep|swerve
+t1.task.action.058,action.motion_toward,1,task.action,Motion toward a destination or objective.,head to|move toward|aim
+t1.task.action.059,action.bodily_repositioning,1,task.action,Bodily repositioning to restore balance.,adjust|recenter|realign
+t1.task.action.060,action.reverent_or,1,task.action,Reverent or ceremonial movement used in ritual.,bow|kneel|process
+t1.task.action.061,action.energetic_bouncing,1,task.action,Energetic bouncing movement expressing enthusiasm.,spring|bound|leap
+t1.task.action.062,action.erratic_motion,1,task.action,Erratic motion caused by confusion or malfunction.,glitch|spasm|misfire
+t1.task.action.063,action.retreat_into,1,task.action,Retreat into isolation or inner space.,withdraw|pull back|recede
+t1.task.action.064,action.motion_that,1,task.action,Motion that restores connection or harmony.,reunite|reconnect|converge
+t1.task.action.065,action.motion_used,1,task.action,Motion used for protection or shielding.,block|cover|intercept
+t1.task.action.066,action.oscillating_movement,1,task.action,Oscillating movement representing instability or transition.,waver|teeter|fluctuate
+t1.task.action.067,action.motion_extending,1,task.action,Motion extending outward from a center point.,expand|extend|radiate
+t1.task.action.068,action.return_to,1,task.action,Return to origin or previous state through motion.,rebound|revisit|snap back
+t1.task.action.069,action.stealth_based,1,task.action,Stealth-based movement designed to remain undetected.,sneak|creep|tiptoe
+t1.task.action.070,action.sweeping_or,1,task.action,Sweeping or wide-ranging motion.,arc|sweep|pan
+t1.task.action.071,action.energetic_coordinated,1,task.action,"Energetic, coordinated group motion toward a shared goal.",mobilize|advance|rally
+t1.task.action.072,action.motion_through,1,task.action,Motion through resistance or obstruction.,push through|struggle|plow
+t1.task.action.073,action.falling_motion,1,task.action,Falling motion caused by sudden collapse or surrender.,crumble|collapse|fall
+t1.task.action.074,action.fine_grained,1,task.action,Fine-grained micro-movements expressing subtlety.,shift slightly|tilt|adjust
+t1.task.action.075,action.aggressive_motion,1,task.action,Aggressive motion intended to dominate or control space.,storm|seize|occupy
+t1.task.action.076,action.unconscious_or,1,task.action,Unconscious or habitual physical movement.,fidget|pace|drum fingers
+t1.task.action.077,action.motion_implying,1,task.action,Motion implying growth or organic expansion.,bloom|spread|unfurl
+t1.task.action.078,action.abrupt_one,1,task.action,"Abrupt, one-time motion with clear intent.",snap|jerk|pop
+t1.task.action.079,action.energetic_repetition,1,task.action,Energetic repetition aimed at breaking through limits.,pound|slam|drive
+t1.task.action.080,action.continuous_motion,1,task.action,Continuous motion that resists being stopped.,roll on|power through|grind
+t1.task.action.081,action.simulated_or,1,task.action,Simulated or imagined motion in digital or mental space.,simulate|visualize movement|render
+t1.task.action.082,action.movement_tied,1,task.action,Movement tied to exploration of identity or transformation.,shift identity|embody|metamorphose
+t1.task.action.083,action.motion_expressed,1,task.action,Motion expressed through sound or vibration.,hum|resonate|echo
+t1.task.action.084,action.nonlinear_motion,1,task.action,Nonlinear motion disrupting expected path.,zigzag|swerve|deviate
+t1.task.action.085,action.action_that,1,task.action,Action that initiates broader motion or change.,trigger|kickstart|ignite
+t1.task.action.086,action.motion_used,1,task.action,Motion used to stabilize an unstable structure.,brace|anchor|counterbalance
+t1.task.action.087,action.reverberating_or,1,task.action,Reverberating or echoing motion from original impact.,ripple|shockwave|bounce back
+t1.task.action.088,action.motion_signaling,1,task.action,Motion signaling invitation or openness.,gesture in|welcome|open arms
+t1.task.action.089,action.transdimensional_or,1,task.action,Transdimensional or speculative movement across realities.,phase shift|jump realms|cross veil
+t1.task.action.090,action.motion_that,1,task.action,Motion that resists finality or completion.,linger|stretch out|delay
+t1.task.action.091,action.motion_embedded,1,task.action,"Motion embedded in memory, ritual, or repetition.",rehearse|reenact|retrace
+t1.task.action.092,action.clumsy_or,1,task.action,Clumsy or inefficient motion lacking coordination.,stumble|fumble|wobble
+t1.task.action.093,action.covert_or,1,task.action,Covert or encrypted motion concealed from view.,cloak|mask|obscure
+t1.task.action.094,action.multi_directional,1,task.action,Multi-directional motion expressing indecisiveness.,back and forth|zigzag|oscillate
+t1.task.action.095,action.celestial_or,1,task.action,Celestial or cosmic-scale movement.,drift through space|orbital shift|stellar transit
+t1.task.action.096,action.motion_representing,1,task.action,Motion representing surrender or collapse of resistance.,kneel|submit|fold
+t1.task.action.097,action.motion_that,1,task.action,Motion that marks time or progression.,tick|turn|rotate
+t1.task.action.098,action.movement_imitating,1,task.action,Movement imitating another’s pattern or flow.,mirror|sync|shadow
+t1.task.action.099,action.motion_through,1,task.action,Motion through non-physical conceptual layers.,ascend dimensions|layer shift|climb abstraction
+t1.task.action.100,action.motion_that,1,task.action,Motion that returns to a point of origin with transformation.,cycle back|return changed|close the loop
+t2.time.modifier.001,modifier.the_beginning,2,time.modifier,The beginning point of an action or process in time.,start|initiate|commence
+t2.time.modifier.002,modifier.the_final,2,time.modifier,The final point of a timeline or process.,end|conclude|terminate
+t2.time.modifier.003,modifier.a_pause,2,time.modifier,A pause or temporary halt within a time flow.,pause|break|interruption
+t2.time.modifier.004,modifier.progression_from,2,time.modifier,Progression from one state or phase to another.,transition|shift|move on
+t2.time.modifier.005,modifier.a_repeating,2,time.modifier,A repeating cycle or regularly recurring time pattern.,cycle|loop|repeat
+t2.time.modifier.006,modifier.anticipated_occurrence,2,time.modifier,Anticipated occurrence before an event.,foresee|expect|predict
+t2.time.modifier.007,modifier.event_or,2,time.modifier,Event or action that follows another in time.,after|next|then
+t2.time.modifier.008,modifier.temporal_relation,2,time.modifier,Temporal relation of two events occurring at once.,simultaneous|concurrent|parallel
+t2.time.modifier.009,modifier.measurement_of,2,time.modifier,Measurement of time in defined intervals.,duration|span|length
+t2.time.modifier.010,modifier.a_known,2,time.modifier,A known moment or fixed point in time.,timestamp|checkpoint|moment
+t2.time.modifier.011,modifier.an_event,2,time.modifier,An event placed in historical or linear order.,chronicle|timeline|record
+t2.time.modifier.012,modifier.the_return,2,time.modifier,The return of an event after a time delay.,resurface|recur|come back
+t2.time.modifier.013,modifier.long_delay,2,time.modifier,Long delay or extension beyond expected time.,postpone|prolong|defer
+t2.time.modifier.014,modifier.period_preceding,2,time.modifier,Period preceding an important change or event.,lead-up|build|prelude
+t2.time.modifier.015,modifier.brief_segment,2,time.modifier,Brief segment of time with intense focus or impact.,flash|instant|moment
+t2.time.modifier.016,modifier.temporal_dislocation,2,time.modifier,Temporal dislocation or non-linear time sequence.,time jump|flashback|out of order
+t2.time.modifier.017,modifier.gradual_unfolding,2,time.modifier,Gradual unfolding of events over time.,evolve|develop|unfold
+t2.time.modifier.018,modifier.expected_arrival,2,time.modifier,Expected arrival or occurrence within a timeline.,due|scheduled|incoming
+t2.time.modifier.019,modifier.time_as,2,time.modifier,Time as perceived subjectively by an individual.,drag|rush|stand still
+t2.time.modifier.020,modifier.cyclical_pattern,2,time.modifier,Cyclical pattern tied to natural or seasonal rhythms.,season|rotation|solstice
+t2.time.modifier.021,modifier.discrete_phase,2,time.modifier,Discrete phase within a larger progression.,stage|step|phase
+t2.time.modifier.022,modifier.an_action,2,time.modifier,An action delayed but eventually executed.,belated|catch up|follow through
+t2.time.modifier.023,modifier.moment_of,2,time.modifier,Moment of synchronization between separate events.,align|sync|coincide
+t2.time.modifier.024,modifier.relative_position,2,time.modifier,Relative position in a time-based hierarchy.,earlier|later|prior
+t2.time.modifier.025,modifier.rapid_sequence,2,time.modifier,Rapid sequence of events in compressed time.,flurry|cascade|onslaught
+t2.time.modifier.026,modifier.temporal_perspective,2,time.modifier,Temporal perspective on what is yet to come.,future|forthcoming|ahead
+t2.time.modifier.027,modifier.the_perceived,2,time.modifier,The perceived end of an era or period.,closure|sunset|expiration
+t2.time.modifier.028,modifier.shifting_from,2,time.modifier,Shifting from timelessness to time-awareness.,awaken|notice time|come to
+t2.time.modifier.029,modifier.a_decision,2,time.modifier,A decision point that alters future sequences.,turning point|pivot|inflection
+t2.time.modifier.030,modifier.loss_of,2,time.modifier,Loss of clear temporal continuity.,disorient|blur|fragment
+t2.time.modifier.031,modifier.placement_of,2,time.modifier,Placement of one action before another intentionally.,precede|preempt|go before
+t2.time.modifier.032,modifier.time_related,2,time.modifier,Time-related compression of multiple actions into one frame.,condense|summarize|pack
+t2.time.modifier.033,modifier.scheduled_repetition,2,time.modifier,Scheduled repetition at fixed intervals.,recurring|routine|habitual
+t2.time.modifier.034,modifier.temporal_gap,2,time.modifier,Temporal gap filled with inactivity or silence.,lull|hiatus|void
+t2.time.modifier.035,modifier.change_in,2,time.modifier,Change in time awareness due to emotional intensity.,slow down|rush by|timeless
+t2.time.modifier.036,modifier.time_treated,2,time.modifier,Time treated as a linear construct to be traversed.,timeline|progression|path
+t2.time.modifier.037,modifier.temporal_logic,2,time.modifier,Temporal logic for ordering cause and effect.,sequence|order|progression
+t2.time.modifier.038,modifier.historical_resonance,2,time.modifier,Historical resonance carried forward through time.,legacy|carryover|echo
+t2.time.modifier.039,modifier.extended_wait,2,time.modifier,Extended wait due to delay or external blockage.,stall|hold up|delay
+t2.time.modifier.040,modifier.non_verbal,2,time.modifier,Non-verbal cues of time passage or urgency.,clock ticking|sunset|shadow shift
+t2.time.modifier.041,modifier.simulated_time,2,time.modifier,Simulated time in artificial or digital contexts.,render time|clock speed|frame rate
+t2.time.modifier.042,modifier.symbolic_representation,2,time.modifier,Symbolic representation of recurring time states.,déjà vu|echo|returning feeling
+t2.time.modifier.043,modifier.planned_acceleration,2,time.modifier,Planned acceleration or rush toward a deadline.,sprint|rush|push forward
+t2.time.modifier.044,modifier.experience_of,2,time.modifier,Experience of time in fragmented or disjointed ways.,snapshots|clips|jumps
+t2.time.modifier.045,modifier.a_moment,2,time.modifier,A moment of temporal significance or recognition.,milestone|marker|event
+t2.time.modifier.046,modifier.disruption_of,2,time.modifier,Disruption of expected timing in a sequence.,out of sync|offbeat|delay
+t2.time.modifier.047,modifier.meta_awareness,2,time.modifier,Meta-awareness of time as a construct or illusion.,timeless|nonlinear|constructed
+t2.time.modifier.048,modifier.time_related,2,time.modifier,Time-related deception or manipulation.,fake timestamp|time distortion|altered record
+t2.time.modifier.049,modifier.temporal_restoration,2,time.modifier,Temporal restoration after disruption.,reset|restore order|sync again
+t2.time.modifier.050,modifier.abrupt_termination,2,time.modifier,Abrupt termination of temporal flow.,cut short|end suddenly|snap
+t2.time.modifier.051,modifier.memory_based,2,time.modifier,Memory-based orientation to past events.,recall|remember|look back
+t2.time.modifier.052,modifier.the_process,2,time.modifier,The process of anchoring actions to specific times.,schedule|plan|allocate
+t2.time.modifier.053,modifier.time_perceived,2,time.modifier,Time perceived as infinite or unreachable.,eternity|forever|unending
+t2.time.modifier.054,modifier.a_disruption,2,time.modifier,A disruption in expected temporal reality.,time warp|glitch|disruption
+t2.time.modifier.055,modifier.effort_to,2,time.modifier,Effort to extend time beyond natural limits.,prolong|stretch|extend
+t2.time.modifier.056,modifier.compact_or,2,time.modifier,Compact or accelerated experience of a long period.,time lapse|compress|condense
+t2.time.modifier.057,modifier.structured_repetition,2,time.modifier,Structured repetition to mark rhythm or habit.,routine|ritual|habit
+t2.time.modifier.058,modifier.symbolic_anticipation,2,time.modifier,Symbolic anticipation of what is to come.,omen|foreshadow|premonition
+t2.time.modifier.059,modifier.systematic_segmentation,2,time.modifier,Systematic segmentation of time for measurement.,calendar|clock|schedule
+t2.time.modifier.060,modifier.phase_of,2,time.modifier,Phase of waiting before resolution or answer.,limbo|interlude|pending
+t2.time.modifier.061,modifier.compression_of,2,time.modifier,Compression of multiple historical narratives into one.,myth|legend|summary
+t2.time.modifier.062,modifier.fleeting_or,2,time.modifier,Fleeting or passing nature of certain moments.,transient|ephemeral|fleeting
+t2.time.modifier.063,modifier.sequential_logic,2,time.modifier,Sequential logic binding past to future.,cause and effect|timeline|continuum
+t2.time.modifier.064,modifier.symbolic_reset,2,time.modifier,Symbolic reset or renewal in the temporal cycle.,new beginning|rebirth|restart
+t2.time.modifier.065,modifier.temporal_accumulation,2,time.modifier,Temporal accumulation or buildup toward change.,momentum|tension|crescendo
+t2.time.modifier.066,modifier.memory_distortion,2,time.modifier,Memory distortion affecting time perception.,false memory|time fog|confabulation
+t2.time.modifier.067,modifier.perceived_acceleration,2,time.modifier,Perceived acceleration toward an ending.,spiral|rush|countdown
+t2.time.modifier.068,modifier.time_based,2,time.modifier,Time-based alignment between separate systems.,sync|coordinate|align
+t2.time.modifier.069,modifier.temporal_handoff,2,time.modifier,Temporal handoff or succession.,pass on|inherit|succeed
+t2.time.modifier.070,modifier.reinforcement_of,2,time.modifier,Reinforcement of time logic through repetition.,confirm|restate|cycle back
+t2.time.modifier.071,modifier.experience_of,2,time.modifier,Experience of time that deviates from consensus reality.,subjective time|private timeline|personal chronology
+t2.time.modifier.072,modifier.symbolic_moment,2,time.modifier,Symbolic moment of convergence from different paths.,intersection|synchronicity|meeting point
+t2.time.modifier.073,modifier.time_used,2,time.modifier,Time used as a mechanism of control or authority.,deadline|time limit|curfew
+t2.time.modifier.074,modifier.anticipated_time,2,time.modifier,Anticipated time window for action or change.,opening|opportunity|window
+t2.time.modifier.075,modifier.time_defined,2,time.modifier,Time defined by absence or non-events.,void|silence|nothingness
+t2.time.modifier.076,modifier.cultural_or,2,time.modifier,Cultural or ritual structuring of time.,calendar cycle|ceremony|holy day
+t2.time.modifier.077,modifier.pacing_of,2,time.modifier,Pacing of events in storytelling or presentation.,tempo|rhythm|timing
+t2.time.modifier.078,modifier.time_based,2,time.modifier,Time-based comparison between parallel outcomes.,alternate timeline|what-if|branching path
+t2.time.modifier.079,modifier.the_inevitable,2,time.modifier,The inevitable return of consequences over time.,karma|back around|full circle
+t2.time.modifier.080,modifier.narrative_compression,2,time.modifier,Narrative compression skipping over inactive time.,jump cut|fade|skip ahead
+t2.time.modifier.081,modifier.symbolic_gateway,2,time.modifier,Symbolic gateway into new time awareness.,awakening|threshold|shift
+t2.time.modifier.082,modifier.perceived_looping,2,time.modifier,Perceived looping of time or events.,loop|replay|again
+t2.time.modifier.083,modifier.time_lag,2,time.modifier,Time-lag or echo after original cause.,aftershock|echo|reverberation
+t2.time.modifier.084,modifier.moment_of,2,time.modifier,Moment of temporal inversion or reversal.,rewind|reverse|backtrack
+t2.time.modifier.085,modifier.the_process,2,time.modifier,The process of integrating past timelines into a whole.,synthesize|merge histories|consolidate
+t2.time.modifier.086,modifier.dissonance_between,2,time.modifier,Dissonance between expected and actual time flow.,off-sync|jarring|break in rhythm
+t2.time.modifier.087,modifier.cultural_perception,2,time.modifier,Cultural perception of time as spiritual or sacred.,kairos|divine timing|ritual time
+t2.time.modifier.088,modifier.emergent_patterns,2,time.modifier,Emergent patterns in temporal chaos.,serendipity|fractal rhythm|unexpected sequence
+t2.time.modifier.089,modifier.historical_continuity,2,time.modifier,Historical continuity that transcends individuals.,tradition|lineage|heritage
+t2.time.modifier.090,modifier.cross_temporal,2,time.modifier,Cross-temporal communication or perception.,prophecy|premonition|retrospect
+t2.time.modifier.091,modifier.temporal_buffering,2,time.modifier,Temporal buffering to allow space before engagement.,cooldown|grace period|gap
+t2.time.modifier.092,modifier.awareness_of,2,time.modifier,Awareness of being inside a moment of change.,transition point|in-between|crossfade
+t2.time.modifier.093,modifier.symbolic_act,2,time.modifier,Symbolic act that seals or marks the end of time segment.,close|sign off|mark completion
+t2.time.modifier.094,modifier.temporal_entanglement,2,time.modifier,Temporal entanglement between distant events.,nonlocal effect|entangled timeline|linked fates
+t2.time.modifier.095,modifier.time_seen,2,time.modifier,Time seen as a landscape for inner exploration.,dream time|journey|vision walk
+t2.time.modifier.096,modifier.delay_caused,2,time.modifier,Delay caused by overload or excess processes.,lag|overload|clog
+t2.time.modifier.097,modifier.permanence_or,2,time.modifier,Permanence or temporal anchoring through ritual.,consecrate|enshrine|mark
+t2.time.modifier.098,modifier.interpersonal_alignment,2,time.modifier,Interpersonal alignment of pacing and rhythm.,sync up|fall into rhythm|pace match
+t2.time.modifier.099,modifier.imagined_or,2,time.modifier,Imagined or speculative time that never occurred.,hypothetical past|alternate history|counterfactual
+t2.time.modifier.100,modifier.temporal_fusion,2,time.modifier,Temporal fusion of multiple states into a single moment.,timeless unity|collapse|singularity
+t2.math.quantity.001,quantity.small_quantity,2,math.quantity,Small Quantity — intent involving 'small quantity' conceptual amount.,few|scant|barely
+t2.math.quantity.002,quantity.large_quantity,2,math.quantity,Large Quantity — intent involving 'large quantity' conceptual amount.,many|abundant|numerous
+t2.math.quantity.003,quantity.exact_quantity,2,math.quantity,Exact Quantity — intent involving 'exact quantity' conceptual amount.,exact|specific|precise
+t2.math.quantity.004,quantity.rough_estimate,2,math.quantity,Rough Estimate — intent involving 'rough estimate' conceptual amount.,around|about|roughly
+t2.math.quantity.005,quantity.excessive_amount,2,math.quantity,Excessive Amount — intent involving 'excessive amount' conceptual quantity.,too much|overload|flood
+t2.math.quantity.006,quantity.insufficient_amount,2,math.quantity,Insufficient Amount — intent involving 'insufficient amount' conceptual quantity.,not enough|lacking|short
+t2.math.quantity.007,quantity.incremental_increase,2,math.quantity,Incremental Increase — intent involving gradual or stepwise accumulation.,add|grow|accumulate
+t2.math.quantity.008,quantity.reduction_or,2,math.quantity,Reduction or Loss — intent involving decreasing or losing quantity.,decrease|shrink|reduce
+t2.math.quantity.009,quantity.maximum_limit,2,math.quantity,Maximum Limit — intent involving an upper boundary of quantity.,cap|ceiling|upper bound
+t2.math.quantity.010,quantity.minimum_threshold,2,math.quantity,Minimum Threshold — intent involving a lower limit of acceptable quantity.,floor|baseline|minimum
+t2.math.quantity.011,quantity.balanced_quantity,2,math.quantity,Balanced Quantity — intent focused on equilibrium in quantity.,just right|sufficient|adequate
+t2.math.quantity.012,quantity.unmeasurable_intent,2,math.quantity,Unmeasurable — intent concerning quantities beyond standard measurement.,countless|infinite|immeasurable
+t2.math.quantity.013,quantity.zero_or,2,math.quantity,Zero or None — intent involving total absence of quantity.,empty|none|void
+t2.math.quantity.014,quantity.comparative_more,2,math.quantity,Comparative More — intent expressing increase relative to something else.,more than|greater|surplus
+t2.math.quantity.015,quantity.comparative_less,2,math.quantity,Comparative Less — intent expressing decrease relative to something else.,less than|fewer|deficient
+t2.math.quantity.016,quantity.distributed_amount,2,math.quantity,Distributed Amount — intent of spreading or allocating quantity.,share|allocate|distribute
+t2.math.quantity.017,quantity.concentrated_amount,2,math.quantity,Concentrated Amount — intent involving clustering or gathering quantity in one area.,cluster|focus|bundle
+t2.math.quantity.018,quantity.potential_quantity,2,math.quantity,Potential Quantity — intent involving expandable or latent quantity.,could be more|expandable|scalable
+t2.math.quantity.019,quantity.diminishing_returns,2,math.quantity,Diminishing Returns — intent involving quantity yielding less value over time.,less effect|weaker outcome|exhaustion
+t2.math.quantity.020,quantity.overflow_intent,2,math.quantity,Overflow — intent describing quantity that exceeds container or boundary.,spill over|bursting|exceed
+t2.math.quantity.021,quantity.fractional_amount,2,math.quantity,Fractional Amount — intent involving part of a whole.,half|partial|segment
+t2.math.quantity.022,quantity.symbolic_measure,2,math.quantity,Symbolic Measure — intent using quantity metaphorically.,token|trace|hint
+t2.math.quantity.023,quantity.invisible_quantity,2,math.quantity,Invisible Quantity — intent involving unseen or subtle amounts.,latent|hidden|subtle
+t2.math.quantity.024,quantity.exchange_of,2,math.quantity,Exchange of Quantity — intent describing transformation of quantity through trade.,trade|barter|convert
+t2.math.quantity.025,quantity.random_quantity,2,math.quantity,Random Quantity — intent involving unpredictably varying amount.,random|mixed|scatter
+t2.math.quantity.026,quantity.time_based,2,math.quantity,Time-based Quantity — intent involving amounts measured over time.,interval|rate|pace
+t2.math.quantity.027,quantity.conditional_quantity,2,math.quantity,Conditional Quantity — intent involving potential quantity based on conditions.,if needed|provisional|contingent
+t2.math.quantity.028,quantity.variable_quantity,2,math.quantity,Variable Quantity — intent where amount shifts dynamically.,varying|dynamic|unstable
+t2.math.quantity.029,quantity.accumulated_total,2,math.quantity,Accumulated Total — intent involving full sum over time.,sum|total|tally
+t2.math.quantity.030,quantity.symbolic_none,2,math.quantity,Symbolic None — intent involving conceptual void or absence.,null|zero point|void state
+t2.math.quantity.031,quantity.overflowing_abundance,2,math.quantity,Overflowing Abundance — intent involving quantity that exceeds all boundaries or expectations.,teeming|brimming|overfull
+t2.math.quantity.032,quantity.measured_portion,2,math.quantity,Measured Portion — intent involving a clearly defined or divided segment of a whole.,slice|portion|serving
+t2.math.quantity.033,quantity.artificial_limitation,2,math.quantity,Artificial Limitation — intent involving imposed constraint on quantity.,capped|restricted|rationed
+t2.math.quantity.034,quantity.gradual_accumulation,2,math.quantity,Gradual Accumulation — intent involving steady build-up of quantity over time.,gather|compile|collect
+t2.math.quantity.035,quantity.erratic_distribution,2,math.quantity,Erratic Distribution — intent involving irregular spread or frequency of amounts.,scatter|uneven|patchy
+t2.math.quantity.036,quantity.overflow_into,2,math.quantity,Overflow into Chaos — intent involving excess quantity causing disorder or instability.,avalanche|deluge|overrun
+t2.math.quantity.037,quantity.survival_level,2,math.quantity,Survival-Level Amount — intent involving bare minimum quantity needed to persist.,minimum viable|bare bones|just enough
+t2.math.quantity.038,quantity.quantified_certainty,2,math.quantity,Quantified Certainty — intent involving confirmed or evidenced amounts.,verified|measured|certified
+t2.math.quantity.039,quantity.obscured_quantity,2,math.quantity,"Obscured Quantity — intent involving amounts that are hidden, misrepresented, or unknown.",concealed|unrevealed|masked
+t2.math.quantity.040,quantity.compound_amount,2,math.quantity,Compound Amount — intent involving sum of multiple sources or layers of quantity.,aggregated|bundled|composite
+t2.math.quantity.041,quantity.implied_quantity,2,math.quantity,Implied Quantity — intent involving quantity assumed but not explicitly stated.,apparent|suggested|understood
+t2.math.quantity.042,quantity.emptied_state,2,math.quantity,Emptied State — intent involving complete removal or draining of quantity.,depleted|drained|vacated
+t2.math.quantity.043,quantity.progressive_scaling,2,math.quantity,Progressive Scaling — intent involving quantity expanding in stages or levels.,tiered|leveled|gradual
+t2.math.quantity.044,quantity.unstable_capacity,2,math.quantity,Unstable Capacity — intent involving fluctuating limits on how much can be held.,fragile|volatile|shifting
+t2.math.quantity.045,quantity.redundant_quantity,2,math.quantity,"Redundant Quantity — intent involving more than needed, often pointlessly.",extra|unnecessary|excess
+t2.math.quantity.046,quantity.subtracted_value,2,math.quantity,Subtracted Value — intent involving removal of a part from the whole.,take away|deduct|subtract
+t2.math.quantity.047,quantity.symbolic_abundance,2,math.quantity,Symbolic Abundance — intent using quantity to express richness or symbolic fullness.,cornucopia|plenty|overflowing
+t2.math.quantity.048,quantity.unclaimed_quantity,2,math.quantity,Unclaimed Quantity — intent involving quantity available but unused or orphaned.,surplus|leftover|abandoned
+t2.math.quantity.049,quantity.default_quantity,2,math.quantity,Default Quantity — intent involving pre-assigned or assumed amounts.,preset|baseline|given
+t2.math.quantity.050,quantity.symbolic_fullness,2,math.quantity,Symbolic Fullness — intent involving abstract or emotional fullness rather than measurable.,fulfilled|whole|saturated
+t2.math.quantity.051,quantity.exhausted_quantity,2,math.quantity,Exhausted Quantity — intent involving the final depletion of available amount.,spent|used up|gone
+t2.math.quantity.052,quantity.overflow_as,2,math.quantity,Overflow as Danger — intent where excessive quantity signals threat or instability.,overload|tipping point|danger zone
+t2.math.quantity.053,quantity.isolated_measure,2,math.quantity,Isolated Measure — intent involving quantity recognized apart from any total or context.,individual|standalone|unit
+t2.math.quantity.054,quantity.symbolic_scarcity,2,math.quantity,Symbolic Scarcity — intent involving conceptual or emotional lack.,emptiness|deficiency|yearning
+t2.math.quantity.055,quantity.mythic_quantity,2,math.quantity,Mythic Quantity — intent involving quantities that defy reality or logic.,endless|bottomless|limitless
+t2.math.quantity.056,quantity.randomized_output,2,math.quantity,Randomized Output — intent involving unpredictable quantity result.,roll|draw|generate
+t2.math.quantity.057,quantity.rate_of,2,math.quantity,Rate of Change — intent involving how fast or slow quantity is changing.,rate|tempo|pace
+t2.math.quantity.058,quantity.invisible_surplus,2,math.quantity,Invisible Surplus — intent involving unacknowledged excess.,hidden wealth|covert abundance|latent excess
+t2.math.quantity.059,quantity.shared_resource,2,math.quantity,Shared Resource — intent involving a quantity meant for collective use.,pool|commons|collective
+t2.math.quantity.060,quantity.symbolic_maximum,2,math.quantity,Symbolic Maximum — intent involving the idea of ultimate or supreme quantity.,peak|limit|totality
+t2.math.quantity.061,quantity.invisible_deficit,2,math.quantity,Invisible Deficit — intent involving unseen or unspoken lack.,gap|shortfall|void
+t2.math.quantity.062,quantity.estimated_range,2,math.quantity,Estimated Range — intent involving upper and lower quantity bounds.,range|spread|band
+t2.math.quantity.063,quantity.precarious_surplus,2,math.quantity,Precarious Surplus — intent involving unstable or risky abundance.,fragile gain|tentative surplus|on the edge
+t2.math.quantity.064,quantity.hidden_units,2,math.quantity,Hidden Units — intent involving discrete but unnoticed amounts.,increments|bits|unseen parts
+t2.math.quantity.065,quantity.implied_deficiency,2,math.quantity,Implied Deficiency — intent involving assumed lack that shapes decisions.,assumed scarcity|anticipated need|expected shortfall
+t2.math.quantity.066,quantity.perceived_sufficiency,2,math.quantity,"Perceived Sufficiency — intent involving the *sense* of having enough, regardless of facts.",felt full|good enough|satisfied
+t2.math.quantity.067,quantity.invisible_overflow,2,math.quantity,Invisible Overflow — intent involving unseen or unnoticed abundance.,undercurrent|excess beneath|background surplus
+t2.math.quantity.068,quantity.multiplicative_growth,2,math.quantity,Multiplicative Growth — intent involving exponential increase in quantity.,compound|multiply|double
+t2.math.quantity.069,quantity.halting_accumulation,2,math.quantity,Halting Accumulation — intent involving an intentional pause in growth.,plateau|pause|stall
+t2.math.quantity.070,quantity.concealed_depletion,2,math.quantity,Concealed Depletion — intent involving hidden loss of quantity.,leak|fade|unnoticed drain
+t2.math.quantity.071,quantity.perpetual_expansion,2,math.quantity,Perpetual Expansion — intent involving unending or self-renewing growth.,ever-growing|renewing|cyclical
+t2.math.quantity.072,quantity.restricted_allocation,2,math.quantity,Restricted Allocation — intent involving controlled distribution of quantity.,ration|limit|filter
+t2.math.quantity.073,quantity.invisible_reservoir,2,math.quantity,Invisible Reservoir — intent involving stored quantity not yet in use.,backlog|reserve|cache
+t2.math.quantity.074,quantity.reflected_quantity,2,math.quantity,Reflected Quantity — intent where one quantity mirrors or influences another.,shadow|mirror|proxy
+t2.math.quantity.075,quantity.compressed_quantity,2,math.quantity,Compressed Quantity — intent involving dense or tightly packed amounts.,condensed|packed|compacted
+t2.math.quantity.076,quantity.latent_potential,2,math.quantity,Latent Potential — intent involving quantities not yet realized.,dormant|held back|unexpressed
+t2.math.quantity.077,quantity.fleeting_surplus,2,math.quantity,Fleeting Surplus — intent involving temporary or vanishing excess.,momentary|short-lived|passing
+t2.math.quantity.078,quantity.symbolic_overflow,2,math.quantity,Symbolic Overflow — intent where excess holds metaphorical meaning.,overflowing heart|emotional flood|bursting with joy
+t2.math.quantity.079,quantity.quantified_identity,2,math.quantity,Quantified Identity — intent involving identity or role defined by amount.,breadwinner|majority|bulk
+t2.math.quantity.080,quantity.final_measure,2,math.quantity,Final Measure — intent involving the last or closing quantity.,last count|final sum|ultimate total
+t1.task.action.101,action.make_a,1,task.action,Make a resource visible or active for interaction.,open the file; open settings
+t1.task.action.102,action.hide_or,1,task.action,"Hide or deactivate a resource, ending interaction.",close the tab; close window
+t1.task.action.103,action.instantiate_a,1,task.action,Instantiate a new object or record.,create a folder; create new note
+t1.task.action.104,action.remove_an,1,task.action,Remove an object or record so it no longer exists.,delete the row; delete draft
+t1.task.action.105,action.persist_current,1,task.action,Persist current state to storage.,save changes; save as draft
+t1.task.action.106,action.modify_the,1,task.action,Modify the properties or content of an object.,edit title; edit description
+t1.task.action.107,action.change_an,1,task.action,Change an object's identifier or label.,rename file to report_v2
+t1.task.action.108,action.change_an,1,task.action,Change an object's location or ordering.,move to folder A; move row up
+t1.task.action.109,action.duplicate_an,1,task.action,Duplicate an object to a new location.,copy the range; copy project
+t1.task.action.110,action.insert_clipboard,1,task.action,Insert clipboard contents at the target location.,paste values; paste at cursor
+t2.time.modifier.101,modifier.constrain_to,2,time.modifier,Constrain to the present moment or immediate execution.,run now; filter to now
+t2.time.modifier.102,modifier.constrain_to,2,time.modifier,Constrain to the current calendar day.,due today; show today only
+t2.time.modifier.103,modifier.constrain_to,2,time.modifier,Constrain to the next calendar day.,remind me tomorrow
+t2.time.modifier.104,modifier.times_strictly,2,time.modifier,Times strictly earlier than a reference point.,before 2025-09-01; before noon
+t2.time.modifier.105,modifier.times_strictly,2,time.modifier,Times strictly later than a reference point.,after yesterday; after 14:00
+t2.time.modifier.106,modifier.closed_interval,2,time.modifier,Closed interval between two times.,between 09:00 and 17:00
+t2.time.modifier.107,modifier.times_up,2,time.modifier,Times up to and including a limit.,until Friday; collect until 30m
+t2.time.modifier.108,modifier.within_a,2,time.modifier,Within a named span or event window.,during business hours; during Q3
+t2.time.modifier.109,modifier.indicates_the,2,time.modifier,Indicates the time repeats on a schedule.,recurring weekly; recurring daily
+t2.time.modifier.110,modifier.specifies_a,2,time.modifier,Specifies a completion time limit.,deadline next week; deadline 2025-08-31
+t2.math.quantity.081,quantity.specify_an,2,math.quantity,Specify an exact numeric or categorical match.,"exactly 10; exactly ""done"""
+t2.math.quantity.082,quantity.specify_an,2,math.quantity,Specify an inexact or close value.,approximately 30; about three hours
+t2.math.quantity.083,quantity.lower_bound,2,math.quantity,Lower bound inclusive.,at least 5; min 10%
+t2.math.quantity.084,quantity.upper_bound,2,math.quantity,Upper bound inclusive.,at most 20; max 2 attempts
+t2.math.quantity.085,quantity.strictly_larger,2,math.quantity,Strictly larger than a reference value.,greater than 50; > 100 MB
+t2.math.quantity.086,quantity.strictly_smaller,2,math.quantity,Strictly smaller than a reference value.,less than 5; < 2 GB
+t2.math.quantity.087,quantity.equality_comparison,2,math.quantity,Equality comparison to a reference value.,"equal to 7; = ""active"""
+t2.math.quantity.088,quantity.closed_interval,2,math.quantity,Closed interval with two numeric bounds.,between 10 and 20; 10–20 inclusive
+t2.math.quantity.089,quantity.select_the,2,math.quantity,Select the highest-ranked N items.,top 10 rows; top 3 scores
+t2.math.quantity.090,quantity.express_a,2,math.quantity,Express a proportion out of 100.,15% increase; reduce by 20%
+t2.spatial.position.001,position.select_items,2,spatial.position,Select items within the default proximity of the active reference point.,near me|nearby|close by
+t2.spatial.position.002,position.constrain_to,2,spatial.position,Constrain to items within N kilometers of the reference point (expects numeric scalar).,within 5 km|radius 2 km|within 10 km
+t2.spatial.position.003,position.select_items,2,spatial.position,Select items strictly contained by the named region or collection.,inside region|within folder|contained in
+t2.spatial.position.004,position.select_items,2,spatial.position,Select items whose spatial extent intersects the region.,overlaps area|intersects region|crosses
+t2.spatial.position.005,position.select_items,2,spatial.position,Select items located at a named place or geocoded label.,at office|at home|at HQ
+t2.spatial.position.006,position.constrain_to,2,spatial.position,Constrain to items under the specified folder path or id.,in /reports/2025|in folder Docs|under /projects
+t2.spatial.position.007,position.restrict_scope,2,spatial.position,Restrict scope to local device storage.,on this device|local only|device storage
+t2.spatial.position.008,position.restrict_scope,2,spatial.position,Restrict scope to cloud-backed storage.,in cloud|cloud only|remote storage
+t2.spatial.position.009,position.limit_to,2,spatial.position,"Limit to latitude/longitude bounding box (minLon,minLat,maxLon,maxLat).",bbox lat/lon|map box|bounding box
+t2.spatial.position.010,position.select_items,2,spatial.position,Select items co-located with the referenced item.,same as file A|colocated|same folder
+t2.spatial.position.011,position.select_items,2,spatial.position,Select items that intersect the given path/polyline.,intersects route|crosses path|along path
+t2.spatial.position.012,position.select_items,2,spatial.position,Select items in folders adjacent to the given folder.,near folder X|adjacent folder|sibling folder
+t2.spatial.position.013,position.constrain_to,2,spatial.position,Constrain to items within N miles of the reference point (expects numeric scalar).,within 3 miles|radius 1 mile|within 10 miles
+t2.spatial.position.014,position.exclude_items,2,spatial.position,Exclude items contained by the named region.,outside region|not in area|exclude zone
+t2.spatial.position.015,position.select_items,2,spatial.position,Select items whose boundaries touch the region boundary.,touching boundary|adjacent to|meets border
+t2.object.structure.101,structure.order_by,2,object.structure,Order by timestamp (created/updated; implementation-defined default).,sort by date|order by date|newest first
+t2.object.structure.102,structure.order_lexicographically,2,object.structure,Order lexicographically by name/title.,sort by name|order by name|Aâ†’Z
+t2.object.structure.103,structure.order_by,2,object.structure,Order by item size.,sort by size|largest first|smallest first
+t2.object.structure.104,structure.order_by,2,object.structure,Order by a priority field when present.,sort by priority|high to low|low to high
+t2.object.structure.105,structure.set_ascending,2,object.structure,Set ascending order for the active sort key.,ascending|Aâ†’Z|lowest first
+t2.object.structure.106,structure.set_descending,2,object.structure,Set descending order for the active sort key.,descending|Zâ†’A|highest first
+t2.object.structure.107,structure.use_human,2,object.structure,Use human-friendly natural sort (numbers collate).,natural order|human sort|collated
+t2.object.structure.108,structure.randomize_order,2,object.structure,Randomize order of items.,random|shuffle|mixed
+t2.object.structure.109,structure.add_a,2,object.structure,Add a stable secondary sort key to break ties.,then by|secondary key|tie-breaker
+t2.object.structure.110,structure.require_sort,2,object.structure,Require sort stability across equal keys.,stable sort|preserve order|stable
+t2.object.structure.111,structure.place_null,2,object.structure,Place null/empty values before non-null values.,nulls first|blanks first|empty first
+t2.object.structure.112,structure.place_null,2,object.structure,Place null/empty values after non-null values.,nulls last|blanks last|empty last
+t2.object.structure.113,structure.apply_locale,2,object.structure,Apply locale-aware collation rules.,locale order|localized sort|language aware
+t2.object.structure.114,structure.invert_the,2,object.structure,Invert the current ordering direction.,reverse|flip order|invert
+t2.object.structure.115,structure.randomize_order,2,object.structure,Randomize order with a reproducible seed.,seeded shuffle|shuffle with seed|deterministic shuffle
+t1.data.flow.001,flow.keep_rows,1,data.flow,Keep rows where the active field contains the substring.,contains 'report'|includes 'Q2'|has 'draft'
+t1.data.flow.002,flow.keep_rows,1,data.flow,Keep rows where the active field has the prefix.,starts with 'pro'|prefix 'img_'|begins '2025'
+t1.data.flow.003,flow.keep_rows,1,data.flow,Keep rows where the active field has the suffix.,ends with '.csv'|suffix '_final'|ends 'v2'
+t1.data.flow.004,flow.keep_rows,1,data.flow,Keep rows matching the regular expression.,regex '^re'|matches '.*test.*'|pattern
+t1.data.flow.005,flow.keep_rows,1,data.flow,Keep rows where the field equals the value (case-sensitive).,equals 'foo'|exact match|case-sensitive
+t1.data.flow.006,flow.keep_rows,1,data.flow,Keep rows where the field equals the value (case-insensitive).,equals 'foo' (icase)|case-insensitive|icase match
+t1.data.flow.007,flow.keep_rows,1,data.flow,Keep rows where the field is null/empty.,is empty|blank|null
+t1.data.flow.008,flow.keep_rows,1,data.flow,Keep rows where the field is non-empty.,not empty|non-blank|present
+t1.data.flow.009,flow.keep_rows,1,data.flow,Keep rows where the field value is in the given set.,"in {a,b,c}|member of list|whitelist"
+t1.data.flow.010,flow.drop_rows,1,data.flow,Drop rows where the field value is in the given set.,"not in {a,b,c}|exclude list|blacklist"
+t1.data.flow.011,flow.keep_rows,1,data.flow,Keep rows where the numeric field is greater than N.,> 10|>= 11|greater than 10
+t1.data.flow.012,flow.keep_rows,1,data.flow,Keep rows where the numeric field is less than N.,< 10|<= 9|less than 10
+t1.data.flow.013,flow.keep_rows,1,data.flow,Keep rows where the numeric field is between A and B inclusive.,between 1 and 10|1â€“10 inclusive|range 1-10
+t1.data.flow.014,flow.keep_rows,1,data.flow,Keep rows where the date/datetime lies between start and end.,date 2025-01-01..2025-12-31|within 2025|in range
+t1.data.flow.015,flow.keep_rows,1,data.flow,"Keep rows where normalized form equals the value (e.g., diacritics folded).",equals normalized|folded match|normalized equal
+t2.modifier.intensity.001,intensity.select_the,2,modifier.intensity,Select the 'title' attribute as the active field.,title|name|heading
+t2.modifier.intensity.002,intensity.select_the,2,modifier.intensity,Select the owner attribute as the active field.,owner|owner name|owned by
+t2.modifier.intensity.003,intensity.select_the,2,modifier.intensity,Select the assignee/responsible attribute as the active field.,assignee|assigned to|responsible
+t2.modifier.intensity.004,intensity.select_the,2,modifier.intensity,Select the status/state attribute as the active field.,status|state|phase
+t2.modifier.intensity.005,intensity.select_the,2,modifier.intensity,Select the creation timestamp as the active field.,created at|creation date|date created
+t2.modifier.intensity.006,intensity.select_the,2,modifier.intensity,Select the last-updated timestamp as the active field.,updated at|last updated|modified date
+t2.modifier.intensity.007,intensity.select_the,2,modifier.intensity,Select the due/deadline timestamp as the active field.,due at|deadline|due date
+t2.modifier.intensity.008,intensity.select_the,2,modifier.intensity,Select the size metric as the active field.,size|filesize|length
+t2.modifier.intensity.009,intensity.select_the,2,modifier.intensity,Select the type/kind attribute as the active field.,type|kind|category
+t2.modifier.intensity.010,intensity.select_the,2,modifier.intensity,Select the priority attribute as the active field.,priority|P0/P1/P2|importance
+t2.modifier.intensity.011,intensity.select_the,2,modifier.intensity,Select the filename extension as the active field.,extension|file ext|suffix
+t2.modifier.intensity.012,intensity.select_the,2,modifier.intensity,Select the MIME/content-type as the active field.,MIME type|content type|mimetype
+t2.modifier.intensity.013,intensity.select_the,2,modifier.intensity,Select the owning team/group attribute as the active field.,owner group|team|group
+t2.modifier.intensity.014,intensity.select_the,2,modifier.intensity,Select the tags/labels attribute as the active field.,tags|labels|keywords
+t2.modifier.intensity.015,intensity.select_the,2,modifier.intensity,Select the path/folder-location attribute as the active field.,path|folder path|location
+t2.math.quantity.091,quantity.return_the,2,math.quantity,Return the number of items.,count|how many|number of items
+t2.math.quantity.092,quantity.return_the,2,math.quantity,Return the count of distinct values of the active field.,unique count|distinct values|deduplicated count
+t2.math.quantity.093,quantity.return_the,2,math.quantity,Return the sum of numeric values for the active field.,sum|total|add up
+t2.math.quantity.094,quantity.return_the,2,math.quantity,Return the arithmetic mean of numeric values.,average|mean|avg
+t2.math.quantity.095,quantity.return_the,2,math.quantity,Return the minimum value.,minimum|lowest|smallest
+t2.math.quantity.096,quantity.return_the,2,math.quantity,Return the maximum value.,maximum|highest|largest
+t2.math.quantity.097,quantity.group_rows,2,math.quantity,Group rows by the active field (or list of fields).,group by|bucket by|aggregate by
+t2.math.quantity.098,quantity.filter_groups,2,math.quantity,Filter groups by a post-aggregation predicate.,having condition|post-group filter|group filter
+t2.math.quantity.099,quantity.return_the,2,math.quantity,"Return the p-th percentile; expects p in [0,100].",95th percentile|percentile 50|median-ish
+t2.math.quantity.100,quantity.return_the,2,math.quantity,Return the standard deviation of numeric values.,standard deviation|sigma|spread
+t2.math.quantity.101,quantity.return_the,2,math.quantity,Return the variance of numeric values.,variance|var|dispersion
+t2.math.quantity.102,quantity.return_the,2,math.quantity,Return the most frequent value.,mode|most frequent|common value
+t2.math.quantity.103,quantity.return_the,2,math.quantity,Return the median (50th percentile).,median|middle value|50th percentile
+t2.math.quantity.104,quantity.return_per,2,math.quantity,Return per-group share as ratio of total count.,ratio of counts|count share|proportion
+t2.math.quantity.105,quantity.compute_moving,2,math.quantity,Compute moving average over a window; expects window spec.,7-day average|rolling mean|moving average
+t1.data.flow.016,flow.render_output,1,data.flow,Render output as a tabular grid.,as table|tabular|table view
+t1.data.flow.017,flow.render_output,1,data.flow,Render output as a simple list.,as list|list view|bulleted list
+t1.data.flow.018,flow.export_as,1,data.flow,Export as CSV file.,as CSV|download CSV|CSV export
+t1.data.flow.019,flow.render_export,1,data.flow,Render/export as JSON.,as JSON|JSON output|JSON export
+t1.data.flow.020,flow.render_a,1,data.flow,Render a chart; combine with chart_* to pick type.,as chart|chart view|visualize
+t1.data.flow.021,flow.render_a,1,data.flow,Render a bar/column chart.,bar chart|bars|column chart
+t1.data.flow.022,flow.render_a,1,data.flow,Render a line/time-series chart.,line chart|lines|time series
+t1.data.flow.023,flow.limit_output,1,data.flow,Limit output to the top N items (expects integer).,top 10|first 20|limit 5
+t1.data.flow.024,flow.shorten_wide,1,data.flow,Shorten wide fields in the view with ellipses.,truncate fields|shorten columns|ellipsis
+t1.data.flow.025,flow.paginate_output,1,data.flow,Paginate output; expects page size.,paginate|page 1 of N|next page
+t1.data.flow.026,flow.render_as,1,data.flow,Render as Markdown document.,as Markdown|markdown output|md
+t1.data.flow.027,flow.render_as,1,data.flow,Render as HTML document.,as HTML|html output|web
+t1.data.flow.028,flow.trigger_a,1,data.flow,Trigger a downloadable file artifact.,download file|save file|get file
+t1.data.flow.029,flow.render_a,1,data.flow,Render a pivot/crosstab view.,pivot table|pivot|cross-tab
+t1.data.flow.030,flow.render_a,1,data.flow,Render a small preview subset without side effects.,preview only|sample view|subset
+t1.agent.identity.001,identity.treat_argument,1,agent.identity,Treat argument as a Person entity type.,person|human|individual
+t1.agent.identity.002,identity.treat_argument,1,agent.identity,Treat argument as an Organization entity type.,organization|company|org
+t1.agent.identity.003,identity.treat_argument,1,agent.identity,Treat argument as an Email Address entity type.,email|email address|mail
+t1.agent.identity.004,identity.treat_argument,1,agent.identity,Treat argument as a URL entity type.,url|link|web address
+t1.agent.identity.005,identity.treat_argument,1,agent.identity,Treat argument as a File entity type.,file|document|artifact
+t1.agent.identity.006,identity.treat_argument,1,agent.identity,Treat argument as a Folder/Directory entity type.,folder|directory|path
+t1.agent.identity.007,identity.treat_argument,1,agent.identity,Treat argument as an Image entity type.,image|picture|photo
+t1.agent.identity.008,identity.treat_argument,1,agent.identity,Treat argument as an Audio entity type.,audio|sound|recording
+t1.agent.identity.009,identity.treat_argument,1,agent.identity,Treat argument as a Calendar Date entity type.,date|calendar date|day
+t1.agent.identity.010,identity.treat_argument,1,agent.identity,Treat argument as a DateTime/Timestamp entity type.,datetime|timestamp|date-time
+t1.agent.identity.011,identity.treat_argument,1,agent.identity,Treat argument as a Table/Dataset entity type.,table|dataset|sheet
+t1.agent.identity.012,identity.treat_argument,1,agent.identity,Treat argument as a Text/String entity type.,text|plain text|string
+t1.agent.identity.013,identity.treat_argument,1,agent.identity,Treat argument as an Image-Embedding/Vector entity type.,image vector|embedding|vector
+t1.agent.identity.014,identity.treat_argument,1,agent.identity,Treat argument as a Record Identifier entity type.,identifier|id|record id
+t1.agent.identity.015,identity.treat_argument,1,agent.identity,Treat argument as a Boolean (true/false) entity type.,boolean|true/false|bool
+t1.task.status.001,status.aspectual_cue,1,task.status,Aspectual cue: completed in the past.,in the past|previously|earlier
+t1.task.status.002,status.aspectual_cue,1,task.status,Aspectual cue: occurring at present.,now|currently|at present
+t1.task.status.003,status.aspectual_cue,1,task.status,Aspectual cue: scheduled for future.,later|upcoming|in future
+t1.task.status.004,status.aspect_ongoing,1,task.status,Aspect: ongoing/continuous action.,in progress|ongoing|currently doing
+t1.task.status.005,status.aspect_completed,1,task.status,Aspect: completed with present relevance.,has done|completed|finished
+t1.task.status.006,status.aspect_ongoing,1,task.status,Aspect: ongoing over interval up to reference time.,has been doing|was ongoing|continuing
+t1.task.status.007,status.aspect_occurs,1,task.status,Aspect: occurs regularly or by habit.,usually|habitually|regularly
+t1.task.status.008,status.aspect_occurs,1,task.status,Aspect: occurs repeatedly.,repeatedly|again and again|many times
+t1.task.status.009,status.aspect_onset,1,task.status,Aspect: onset/beginning of an action.,beginning|starting|onset
+t1.task.status.010,status.aspect_cessation,1,task.status,Aspect: cessation/ending of an action.,ending|finishing|ceasing
+t1.task.status.011,status.aspect_about,1,task.status,Aspect: about to start (imminent).,about to|on the verge|going to
+t1.task.status.012,status.aspect_looking,1,task.status,Aspect: looking back at prior state.,looking back|retrospective|in hindsight
+t1.task.status.013,status.aspect_extended,1,task.status,Aspect: extended duration.,for a long time|prolonged|extended
+t1.task.status.014,status.aspect_instantaneous,1,task.status,Aspect: instantaneous or momentary.,instantaneous|momentary|one-off
+t1.task.status.015,status.aspect_resulting,1,task.status,Aspect: resulting state after completion.,resulting state|has become|now is
+t1.logic.reasoning.001,reasoning.introduces_a,1,logic.reasoning,Introduces a condition that must be met for the subsequent action to be executed.,if|in the event that|should
+t1.logic.reasoning.002,reasoning.introduces_a,1,logic.reasoning,Introduces a negative condition; the action occurs only if the condition is not met.,unless|if not|except if
+t1.logic.reasoning.003,reasoning.specifies_an,1,logic.reasoning,Specifies an alternative action to be taken if the primary condition is not met.,"otherwise|or else|if not, then"
+t1.logic.reasoning.004,reasoning.specifies_a,1,logic.reasoning,Specifies a continuous condition that must remain true for the action to be valid.,as long as|while|provided that
+t1.logic.reasoning.005,reasoning.introduces_a,1,logic.reasoning,Introduces a potential future condition for which a preparatory action is taken.,in case|just in case|on the off chance
+t1.logic.reasoning.006,reasoning.specifies_that,1,logic.reasoning,Specifies that the condition is the only one under which the action will occur.,only if|exclusively if|only when
+t1.logic.reasoning.007,reasoning.introduces_a,1,logic.reasoning,Introduces a known fact or premise from which the subsequent action logically follows.,given that|seeing as|considering
+t1.logic.reasoning.008,reasoning.introduces_a,1,logic.reasoning,Introduces a condition that is assumed to be true for the purpose of the action.,assuming|supposing|let's assume
+t1.logic.reasoning.009,reasoning.states_a,1,logic.reasoning,States a mandatory prerequisite or input for an action or process.,requires|needs|must have
+t1.logic.reasoning.010,reasoning.specifies_a,1,logic.reasoning,Specifies a condition of absence; the action proceeds if something is not present.,without|in the absence of|lacking
+t1.logic.reasoning.011,reasoning.specifies_that,1,logic.reasoning,Specifies that an action is dependent on the outcome of another event.,contingent on|dependent on|pending the outcome of
+t1.logic.reasoning.012,reasoning.introduces_an,1,logic.reasoning,Introduces an exception to a general rule or statement.,barring|except for|with the exception of
+t1.logic.reasoning.013,reasoning.specifies_that,1,logic.reasoning,Specifies that an action should proceed irrespective of other conditions.,regardless of|irrespective of|no matter what
+t1.logic.reasoning.014,reasoning.specifies_an,1,logic.reasoning,Specifies an action that should occur immediately upon the fulfillment of a condition.,upon|as soon as|once
+t1.logic.reasoning.015,reasoning.specifies_a,1,logic.reasoning,"Specifies a condition that, if met, is sufficient to cause a certain outcome.",is sufficient to|is enough to|suffices for
+t1.logic.reasoning.016,reasoning.specifies_a,1,logic.reasoning,Specifies a condition that is a necessary prerequisite for an outcome.,is necessary for|is required for|can't happen without
+t1.logic.reasoning.017,reasoning.frames_a,1,logic.reasoning,"Frames a condition in the past that, had it been different, would have changed an outcome.",if it weren't for|had it not been for
+t1.logic.reasoning.018,reasoning.specifies_a,1,logic.reasoning,Specifies a default action to be taken if no other conditions apply.,by default|as a fallback|if nothing else
+t1.belief.certainty.001,certainty.indicates_a,1,belief.certainty,Indicates a proposition is possible but not certain.,possibly|maybe|potentially|could be
+t1.belief.certainty.002,certainty.indicates_a,1,belief.certainty,Indicates a proposition is likely to be true but not guaranteed.,probably|likely|most likely
+t1.belief.certainty.003,certainty.indicates_a,1,belief.certainty,Indicates a proposition is known or asserted to be definitely true.,certainly|definitely|undoubtedly
+t1.belief.certainty.004,certainty.indicates_a,1,belief.certainty,Indicates a proposition has been verified or is confirmed by evidence.,verified|confirmed|factually
+t1.belief.certainty.005,certainty.indicates_a,1,belief.certainty,"Indicates a proposition is contested, debated, or unproven.",disputed|contested|unverified
+t1.belief.certainty.006,certainty.frames_a,1,belief.certainty,Frames a proposition as an assumption taken for granted without proof.,assumed|presumably|supposedly
+t1.belief.certainty.007,certainty.indicates_information,1,belief.certainty,Indicates information is from an external source and not directly known.,reportedly|allegedly|according to
+t1.belief.certainty.008,certainty.indicates_a,1,belief.certainty,Indicates a proposition is asserted to be impossible or certainly false.,impossible|cannot be|no way
+t1.belief.certainty.009,certainty.indicates_a,1,belief.certainty,Indicates a proposition is obvious or requires no proof.,obviously|clearly|evidently
+t1.belief.certainty.010,certainty.frames_a,1,belief.certainty,Frames a proposition as existing in theory but not necessarily in practice.,theoretically|in principle|ideally
+t1.belief.certainty.011,certainty.indicates_that,1,belief.certainty,Indicates that a proposition is reasonable and could well be true.,plausible|conceivable|believable
+t1.belief.certainty.012,certainty.indicates_that,1,belief.certainty,Indicates that the evidence is decisive and settles a question beyond doubt.,conclusively|decisively|beyond doubt
+t1.belief.certainty.013,certainty.frames_a,1,belief.certainty,Frames a proposition as based on intuition or a gut feeling rather than explicit evidence.,intuitively|my gut says|instinctively
+t1.belief.certainty.014,certainty.indicates_that,1,belief.certainty,Indicates that a proposition is currently lacking verification.,unconfirmed|pending verification|unsubstantiated
+t1.belief.certainty.015,certainty.indicates_that,1,belief.certainty,Indicates that a claim is based on observation or direct experience.,empirically|observed to be|in practice
+t1.belief.certainty.016,certainty.explicitly_frames,1,belief.certainty,Explicitly frames a statement as a personal opinion or belief.,I believe|in my opinion|I think
+t1.belief.certainty.017,certainty.frames_a,1,belief.certainty,Frames a proposition as being widely known and accepted.,it is known that|as everyone knows|traditionally
+t1.belief.certainty.018,certainty.indicates_that,1,belief.certainty,Indicates that a proposition is true despite appearing to be contrary to what one would expect.,counterintuitively|paradoxically|surprisingly
+t1.belief.certainty.019,certainty.to_reach,1,belief.certainty,To reach a conclusion on the basis of evidence and reasoning.,infer|deduce|conclude
+t1.belief.certainty.020,certainty.to_form,1,belief.certainty,To form a theory or hypothesis without firm evidence.,speculate|hypothesize|guess
+t1.belief.certainty.021,certainty.the_act,1,belief.certainty,The act of suddenly understanding or becoming aware of something.,realize|it dawned on me|I see now
+t1.belief.certainty.022,certainty.to_think,1,belief.certainty,"To think about something again, often to change one's mind.",reconsider|re-evaluate|rethink
+t1.belief.certainty.023,certainty.to_feel,1,belief.certainty,To feel uncertain about something or question its truth.,doubt|question|I'm unsure about
+t1.belief.certainty.024,certainty.to_form,1,belief.certainty,To form an opinion or conclusion about something.,judge|assess|evaluate|determine
+t1.belief.certainty.025,certainty.to_think,1,belief.certainty,To think deeply or carefully about something.,reflect|ponder|contemplate
+t1.belief.certainty.026,certainty.to_bring,1,belief.certainty,"To bring a fact, event, or situation back into one's mind.",remember|recall|recollect
+t1.belief.certainty.027,certainty.to_be,1,belief.certainty,"To be unable to remember a fact, event, or piece of information.",forget|don't remember|it slips my mind
+t1.belief.certainty.028,certainty.to_perceive,1,belief.certainty,"To perceive the intended meaning of words, a language, or a speaker.",understand|comprehend|get it
+t1.belief.certainty.029,certainty.to_fail,1,belief.certainty,To fail to understand something correctly.,misunderstand|misinterpret|get it wrong
+t1.belief.certainty.030,certainty.to_determine,1,belief.certainty,To determine the order for dealing with tasks according to their importance.,prioritize|rank|focus on
+t1.belief.certainty.031,certainty.the_act,1,belief.certainty,The act of expecting or predicting a future event or outcome.,anticipate|expect|foresee
+t1.belief.certainty.032,certainty.the_process,1,belief.certainty,The process of breaking down a complex topic into smaller parts for better understanding.,analyze|examine|break down
+t1.belief.certainty.033,certainty.the_act,1,belief.certainty,The act of combining separate elements to form a coherent whole.,synthesize|integrate|combine
+t1.belief.certainty.034,certainty.the_mental,1,belief.certainty,The mental act of connecting or linking one idea or memory with another.,associate|connect|link
+t1.belief.certainty.035,certainty.the_act,1,belief.certainty,The act of distinguishing or perceiving the difference between things.,differentiate|distinguish|tell apart
+t1.belief.certainty.036,certainty.the_act,1,belief.certainty,The act of forming a mental image of something.,visualize|imagine|picture
+t1.belief.certainty.037,certainty.the_process,1,belief.certainty,The process of considering something as a general quality or idea apart from specific instances.,abstract|generalize|conceptualize
+t1.belief.certainty.038,certainty.the_act,1,belief.certainty,The act of arranging a group of items into classes or categories.,classify|categorize|group
+t2.object.structure.116,structure.signals_that,2,object.structure,Signals that the following statement is intended to clarify a previous one.,to clarify|in other words|let me rephrase
+t2.object.structure.117,structure.signals_that,2,object.structure,Signals that the following statement corrects a previous error.,correction|I meant to say|actually
+t2.object.structure.118,structure.frames_a,2,object.structure,Frames a statement as a digression or parenthetical comment.,as an aside|parenthetically|by the way
+t2.object.structure.119,structure.introduces_an,2,object.structure,Introduces an example to illustrate a point.,for example|for instance|to illustrate
+t2.object.structure.120,structure.signals_that,2,object.structure,Signals that the following statement is a summary of previous points.,in summary|to sum up|in short
+t2.object.structure.121,structure.explicitly_signals,2,object.structure,Explicitly signals a change in the topic of conversation.,changing the subject|moving on|on another note
+t2.object.structure.122,structure.signals_a,2,object.structure,Signals a return to a previous topic after a digression.,to get back on topic|as I was saying|returning to
+t2.object.structure.123,structure.indicates_that,2,object.structure,Indicates that more detail or information will be provided on a point.,to elaborate|in more detail|to expand on that
+t2.object.structure.124,structure.used_to,2,object.structure,Used to stress the importance or significance of the following point.,importantly|note that|to be clear
+t2.object.structure.125,structure.signals_the,2,object.structure,Signals the final point or closing of a discussion.,in conclusion|to conclude|finally
+t2.object.structure.126,structure.introduces_a,2,object.structure,Introduces a topic or frames the context before the main statement.,first of all|to begin|as a preface
+t2.object.structure.127,structure.provides_background,2,object.structure,Provides background or context for the main statement that follows.,for context|to set the scene|as background
+t2.object.structure.128,structure.signals_that,2,object.structure,Signals that the statement builds upon a previous point or interaction.,as a follow-up|building on that|to add to that
+t2.object.structure.129,structure.signals_an,2,object.structure,Signals an intentional repetition of a point for emphasis or clarity.,to reiterate|let me repeat|as I said before
+t2.object.structure.130,structure.indicates_that,2,object.structure,Indicates that a complex idea is being expressed in simpler terms.,in simple terms|to put it simply|in a nutshell
+t2.object.structure.131,structure.acknowledges_the,2,object.structure,Acknowledges the validity or existence of another's point before proceeding.,that's a valid point|I see what you mean|point taken
+t2.object.structure.132,structure.acknowledges_a,2,object.structure,"Acknowledges a point from an opposing argument, often before a rebuttal.",I concede|while it's true that|I'll grant you
+t2.object.structure.133,structure.a_statement,2,object.structure,A statement used to distance the speaker from a potential misinterpretation.,"not to oversimplify|this may be obvious, but"
+t2.object.structure.134,structure.sets_the,2,object.structure,Sets the perspective or frame through which a statement should be interpreted.,from a technical perspective|speaking as a user
+t1.emotion.state.001,state.a_positive,1,emotion.state,"A positive emotional state characterized by feelings of pleasure, contentment, and elation.",happy|joyful|pleased|elated
+t1.emotion.state.002,state.an_emotional,1,emotion.state,"An emotional state of unhappiness, typically resulting from loss, disappointment, or grief.",sad|sorrowful|unhappy|grieving
+t1.emotion.state.003,state.a_strong,1,emotion.state,"A strong feeling of annoyance, displeasure, or hostility.",angry|frustrated|annoyed|irate
+t1.emotion.state.004,state.an_unpleasant,1,emotion.state,An unpleasant emotion caused by the belief that someone or something is dangerous or threatening.,afraid|anxious|fearful|scared
+t1.emotion.state.005,state.a_brief,1,emotion.state,A brief state of emotion experienced as the result of an unexpected event.,surprised|astonished|shocked|amazed
+t1.emotion.state.006,state.a_feeling,1,emotion.state,"A feeling of confidence and security in the reliability, truth, or ability of someone or something.",trusting|confident|secure|safe with
+t1.emotion.state.007,state.a_state,1,emotion.state,A state of looking forward with excitement or expectation to a future event.,anticipating|eager|expectant|looking forward to
+t1.emotion.state.008,state.a_state,1,emotion.state,"A state of being calm, peaceful, and untroubled.",serene|calm|peaceful|tranquil
+t1.emotion.state.009,state.a_state,1,emotion.state,A state of interest or fascination that prompts a desire to know or learn more.,intrigued|curious|fascinated|puzzled
+t1.emotion.state.010,state.the_state,1,emotion.state,"The state of having mixed, contradictory, or conflicting emotional responses toward something.",ambivalent|conflicted|undecided|mixed feelings
+t1.emotion.state.011,state.a_feeling,1,emotion.state,A feeling of reassurance and relaxation following release from anxiety or distress.,relieved|eased|comforted|glad that's over
+t1.emotion.state.012,state.a_feeling,1,emotion.state,A feeling of sadness or displeasure caused by the nonfulfillment of one's hopes or expectations.,disappointed|let down|disheartened
+t1.emotion.state.013,state.the_capacity,1,emotion.state,The capacity to understand or feel what another person is experiencing from within their frame of reference.,empathetic|resonates with|I feel you|understanding
+t1.emotion.state.014,state.a_state,1,emotion.state,A state of peaceful happiness and satisfaction with one's situation.,content|satisfied|fulfilled|at ease
+t1.emotion.state.015,state.a_state,1,emotion.state,"A state of intense and eager enjoyment, interest, or approval.",enthusiastic|excited|thrilled|pumped
+t1.emotion.state.016,state.an_intense,1,emotion.state,"An intense, explosive, and often uncontrolled state of anger. (High-intensity emo003)",rage|fury|outraged|incensed
+t1.emotion.state.017,state.an_overwhelming,1,emotion.state,An overwhelming feeling of great happiness or joyful excitement. (High-intensity emo001),ecstatic|elated|euphoric|overjoyed
+t1.emotion.state.018,state.intense_sorrow,1,emotion.state,"Intense sorrow, especially in response to a profound loss, often coupled with a sense of hopelessness. (High-intensity emo002)",grieving|despair|anguish|heartbroken
+t1.emotion.state.019,state.an_overwhelming,1,emotion.state,"An overwhelming, sudden, and disabling feeling of fear. (High-intensity emo004)",terror|panic|horrified|petrified
+t1.emotion.state.020,state.a_feeling,1,emotion.state,A feeling of intense dislike or revulsion.,loathing|disgusted|repulsed|abhorrence
+t1.emotion.state.021,state.a_feeling,1,emotion.state,"A feeling of deep respect, approval, or reverence for someone or something. (High-intensity emo006)",admiration|veneration|in awe of|reverence
+t1.emotion.state.022,state.a_feeling,1,emotion.state,A feeling of deep pleasure or satisfaction derived from one's own achievements or qualities.,proud|triumphant|sense of accomplishment
+t1.emotion.state.023,state.a_painful,1,emotion.state,A painful feeling of humiliation or distress caused by the consciousness of wrong or foolish behavior.,ashamed|humiliated|disgraced|mortified
+t1.emotion.state.024,state.a_feeling,1,emotion.state,"A feeling of having done wrong or failed in an obligation, accompanied by a sense of responsibility.",guilty|remorseful|regretful|culpable
+t1.emotion.state.025,state.the_state,1,emotion.state,"The state of feeling or showing envy of someone or their achievements and advantages, or resentment against a rival.",jealous|envious|covetous|resentful
+t1.emotion.state.026,state.the_quality,1,emotion.state,The quality of being thankful; a readiness to show appreciation for and to return kindness.,grateful|thankful|appreciative|indebted
+t1.emotion.state.027,state.the_state,1,emotion.state,"The state of being exposed to the possibility of being attacked or harmed, either physically or emotionally.",vulnerable|exposed|defenseless|unprotected
+t1.emotion.state.028,state.the_state,1,emotion.state,The state of feeling weary and restless through lack of interest.,bored|apathetic|uninterested|indifferent
+t1.emotion.state.029,state.the_state,1,emotion.state,The state of being unable to think clearly or to understand something.,confused|bewildered|baffled|perplexed
+t1.emotion.state.030,state.a_feeling,1,emotion.state,A feeling of expectation and desire for a certain thing to happen; confidence in future success.,hopeful|optimistic|confident|expectant
+t1.emotion.state.031,state.a_tendency,1,emotion.state,A tendency to see the worst aspect of things or believe that the worst will happen; a lack of hope.,pessimistic|doubtful|hopeless|cynical
+t1.emotion.state.032,state.a_sentimental,1,emotion.state,A sentimental longing or wistful affection for a period in the past.,nostalgic|reminiscent|wistful
+t1.emotion.state.033,state.a_feeling,1,emotion.state,"A feeling of reverential respect mixed with fear or wonder, often in response to something vast or beautiful.",in awe|wonder|amazement|filled with wonder
+t1.agent.identity.016,identity.to_provide,1,agent.identity,"To provide assistance, encouragement, or solidarity to another entity.",support|back up|ally with|stand by
+t1.agent.identity.017,identity.to_actively,1,agent.identity,"To actively resist, question, or express disapproval of another entity or their position.",oppose|challenge|object to|resist
+t1.agent.identity.018,identity.to_yield,1,agent.identity,"To yield to another's judgment, authority, or leadership.",defer to|follow|yield to|submit to
+t1.agent.identity.019,identity.to_take,1,agent.identity,"To take a position of guidance, authority, or control within a social dynamic.",assert|lead|guide|take charge
+t1.agent.identity.020,identity.to_establish,1,agent.identity,To establish a mutual bond or understanding with another entity.,connect with|relate to|bond with|resonate with
+t1.agent.identity.021,identity.to_work,1,agent.identity,To work jointly with another entity toward a shared goal.,collaborate|cooperate|work together|partner with
+t1.agent.identity.022,identity.to_actively,1,agent.identity,To actively prevent an entity from being part of a group or activity.,exclude|ostracize|shut out|blacklist
+t1.agent.identity.023,identity.to_actively,1,agent.identity,To actively bring an entity into a group or make them feel part of it.,include|welcome|integrate|bring in
+t1.agent.identity.024,identity.to_bring,1,agent.identity,To bring differing parties into agreement or resolve conflict between them.,harmonize|mediate|reconcile|find common ground
+t1.agent.identity.025,identity.to_strive,1,agent.identity,To strive against another entity to achieve a goal or superiority.,compete with|rival|vie for|contend against
+t1.agent.identity.026,identity.to_formally,1,agent.identity,To formally join or identify oneself with a group or cause.,affiliate with|join|identify with|align with
+t1.agent.identity.027,identity.to_formally,1,agent.identity,To formally separate or distance oneself from a group or cause.,disaffiliate from|leave|distance from|break with
+t1.agent.identity.028,identity.to_assign,1,agent.identity,"To assign a task or responsibility to another entity, typically one in a subordinate position.",delegate to|assign|entrust with|hand off
+t1.agent.identity.029,identity.to_hold,1,agent.identity,To hold a discussion with another entity in order to reach a formal agreement.,negotiate with|bargain|seek compromise|haggle
+t1.agent.identity.030,identity.to_respond,1,agent.identity,"To respond to a positive action with another positive action, often from a sense of social obligation.",reciprocate|return the favor|repay|owe
+t1.agent.identity.031,identity.to_advise,1,agent.identity,To advise or train a less experienced person.,mentor|guide|advise|coach
+t1.agent.identity.032,identity.to_defend,1,agent.identity,To defend or keep another entity safe from harm.,protect|defend|watch over|shield
+t1.agent.identity.033,identity.to_behave,1,agent.identity,To behave in accordance with socially accepted conventions or standards.,conform to|fit in|follow the norm|assimilate
+t1.agent.identity.034,identity.to_express,1,agent.identity,To express opinions that are at variance with those commonly or officially held.,dissent|break ranks|go against the grain|rebel
+t1.agent.identity.035,identity.to_control,1,agent.identity,"To control access to a group, community, or area of knowledge.",gatekeep|control access|bar entry|vet
+t1.agent.identity.036,identity.to_act,1,agent.identity,To act or speak officially for another person or group.,represent|speak for|act on behalf of|advocate for
+t1.agent.identity.037,identity.to_match,1,agent.identity,"To match or surpass a person or achievement, typically by imitation.",emulate|imitate|model after|follow in the footsteps of
+t1.agent.identity.038,identity.to_act,1,agent.identity,To act in a way that shows a lack of respect or courtesy; to weaken or subvert.,disrespect|belittle|undermine|disparage
+t1.agent.identity.039,identity.the_restoration,1,agent.identity,The restoration of friendly relations after a conflict.,reconcile with|make amends|mend fences|bury the hatchet
+t1.agent.identity.040,identity.the_state,1,agent.identity,The state of no longer being on friendly terms or part of a social group.,estrange|alienate|grow apart from|disown
+t1.agent.identity.041,identity.the_act,1,agent.identity,The act of taking or assigning responsibility for actions and outcomes.,hold accountable|answer to|take responsibility for
+t1.belief.certainty.039,certainty.an_explicit,1,belief.certainty,An explicit agreement or permission for something to happen or be done.,I consent|with permission|approved|opt-in
+t1.belief.certainty.040,certainty.to_express,1,belief.certainty,To express disapproval or disagreement on ethical or moral grounds.,"I object|dissent|on principle, I disagree"
+t1.belief.certainty.041,certainty.the_act,1,belief.certainty,The act of defining a personal or social limit that should not be crossed.,boundary|this is a limit|that's not acceptable
+t1.belief.certainty.042,certainty.a_preface,1,belief.certainty,A preface used to signal that a potentially challenging statement is intended to be respectful.,with all due respect|respectfully|meaning no offense
+t1.belief.certainty.043,certainty.to_act,1,belief.certainty,"To act with sincere, honest, and fair intentions.",in good faith|sincerely|with good intent|genuinely
+t1.belief.certainty.044,certainty.the_state,1,belief.certainty,The state of having a duty to deal with something or of having control over someone; moral accountability.,responsibly|ethically|accountably|taking ownership
+t1.belief.certainty.045,certainty.the_practice,1,belief.certainty,The practice of providing equal access and opportunity to people who might otherwise be excluded or marginalized.,inclusive of|for everyone|accessible to all
+t1.belief.certainty.046,certainty.the_act,1,belief.certainty,The act of operating in a way that avoids the long-term depletion of natural or social resources.,sustainably|ethically sourced|with future impact in mind
+t1.belief.certainty.047,certainty.impartial_and,1,belief.certainty,Impartial and just treatment or behavior without favoritism or discrimination.,fairly|justly|equitably|impartially
+t1.belief.certainty.048,certainty.a_set,1,belief.certainty,A set of practical strategies and ideas aimed at reducing negative consequences.,to reduce harm|do no harm|for safety|as a precaution
+t1.belief.certainty.049,certainty.the_quality,1,belief.certainty,The quality of being honest and having strong moral principles.,with integrity|on principle|as a matter of principle
+t1.belief.certainty.050,certainty.the_quality,1,belief.certainty,"The quality of being open, honest, and easy to understand in one's actions.",transparently|openly|with full disclosure
+t1.belief.certainty.051,certainty.the_reasonable,1,belief.certainty,The reasonable steps a person should take before entering into an agreement or an action with another party.,with due diligence|thoroughly vetted|after careful consideration
+t1.belief.certainty.052,certainty.a_situation,1,belief.certainty,"A situation in which the concerns or aims of two different parties are incompatible, raising ethical questions.",conflict of interest|vested interest|competing interests
+t1.belief.certainty.053,certainty.a_set,1,belief.certainty,A set of rules or a promise that limits access or places restrictions on certain types of information.,in confidence|confidentially|privately|off the record
+t1.belief.certainty.054,certainty.the_ability,1,belief.certainty,The ability of people to deny knowledge of or responsibility for any damnable actions committed by others.,plausible deniability|without admitting|arms-length
+t1.belief.certainty.055,certainty.an_action,1,belief.certainty,An action or state that violates accepted principles of right and wrong.,unethical|immoral|wrong|unconscionable
+t1.belief.certainty.056,certainty.an_action,1,belief.certainty,An action that is considered legitimate or acceptable because it is done for a good reason.,justified|with good reason|defensible|warranted
+t1.belief.certainty.057,certainty.the_principle,1,belief.certainty,The principle that an action's punishment or response should be commensurate with the severity of the offense.,proportionally|in proportion to|a measured response
+t1.belief.certainty.058,certainty.behavior_showing,1,belief.certainty,Behavior showing high moral standards.,virtuous|righteous|upstanding|principled
+t1.belief.certainty.059,certainty.a_regretful,1,belief.certainty,A regretful acknowledgment of an offense or failure.,I apologize|my apologies|I regret|acknowledging the harm
+t1.belief.certainty.060,certainty.the_act,1,belief.certainty,"The act of compensating for loss, damage, or injury; making amends.",to make restitution|reparation|making it right|to compensate
+t1.belief.certainty.061,certainty.a_conscious,1,belief.certainty,"A conscious, deliberate decision to release feelings of resentment or vengeance toward a person who has harmed you.",I forgive|forgiveness|to grant pardon
+t1.belief.certainty.062,certainty.the_act,1,belief.certainty,"The act of exposing any kind of information or activity that is deemed illegal, unethical, or not correct.",to blow the whistle|reporting wrongdoing|exposing
+t1.comm.intent.201,intent.expresses_a,1,comm.intent,Expresses a clear aim or plan to perform an action.,intend to|my intention is|aim to|going to
+t1.comm.intent.202,intent.indicates_that,1,comm.intent,Indicates that an action is part of a considered plan or schedule.,plan to|planning on|scheduled to|the plan is
+t1.comm.intent.203,intent.signals_a,1,comm.intent,Signals a firm promise or solemn pledge to perform an action.,commit to|vow to|promise to|I will
+t1.comm.intent.204,intent.to_put,1,comm.intent,To put forward an action or idea for consideration by others.,propose|suggest|recommend|move that
+t1.comm.intent.205,intent.frames_an,1,comm.intent,"Frames an action as the means to achieve a specific, desired outcome.",the goal is|my objective is|in order to achieve
+t1.comm.intent.206,intent.expresses_readiness,1,comm.intent,Expresses readiness or agreement to perform an action if needed or requested.,willing to|prepared to|ready to|happy to
+t1.comm.intent.207,intent.indicates_a,1,comm.intent,"Indicates a hope or want for an action to occur, without a firm plan or commitment.",want to|wish to|would like to|hope to
+t1.comm.intent.208,intent.the_act,1,comm.intent,The act of formally or politely asking for an action to be performed.,request that|I ask that|please
+t1.comm.intent.209,intent.to_present,1,comm.intent,To present an action for acceptance or rejection by another.,offer to|I can|shall I|let me
+t1.comm.intent.210,intent.the_intent,1,comm.intent,The intent to treat a task or goal as more important than others.,prioritize|focus on|make a priority|put first
+t1.comm.intent.211,intent.the_intent,1,comm.intent,"The intent to phase out or discourage the use of something, often while providing an alternative.",deprecate|phase out|discourage use of|retire
+t1.comm.intent.212,intent.the_intent,1,comm.intent,The intent to raise an issue or task to a higher level of authority or urgency for resolution.,escalate|raise the issue|report up|flag for review
+t1.comm.intent.213,intent.the_intent,1,comm.intent,"The intent to formally reject or forbid an action or proposal, often from a position of authority.",veto|formally reject|block|overrule
+t1.comm.intent.214,intent.a_stated,1,comm.intent,A stated intention to not perform a requested or expected action.,refuse to|decline to|will not|unwilling
+t1.comm.intent.215,intent.expresses_a,1,comm.intent,Expresses a lack of readiness or a pause before committing to an action.,hesitate to|reluctant to|uneasy about|have reservations
+t1.comm.intent.216,intent.the_intent,1,comm.intent,"The intent to deliberately stay away from or prevent an action, topic, or outcome.",avoid|steer clear of|prevent|sidestep
+t1.comm.intent.217,intent.expresses_a,1,comm.intent,"Expresses a readiness to act, contingent upon a specific condition being met.","willing to... if|prepared to, provided that|I will, as long as"
+t1.comm.intent.218,intent.expresses_a,1,comm.intent,Expresses a possible future action that is not yet planned or committed to.,might|may|could|considering
+t1.comm.intent.219,intent.expresses_a,1,comm.intent,"Expresses a strong hope or ambition to achieve something, often a long-term goal.",aspire to|strive for|dream of|aim high
+t2.causality.just.001,just.indicates_the,2,causality.just,Indicates the direct reason or cause for an action or state.,because|since|as|due to
+t2.causality.just.002,just.specifies_the,2,causality.just,Specifies the intended goal or purpose of an action.,in order to|so that|for the purpose of|with the aim of
+t2.causality.just.003,just.links_a,2,causality.just,Links a cause to its logical result or consequence.,therefore|as a result|consequently|hence
+t2.causality.just.004,just.frames_a,2,causality.just,Frames a statement as the explanation for a previously mentioned fact or situation.,that's why|which explains|the reason being
+t2.causality.just.005,just.indicates_that,2,causality.just,"Indicates that an action or conclusion is founded upon a prior event, reason, or piece of evidence.",based on|on the grounds of|stemming from
+t2.causality.just.006,just.attributes_an,2,causality.just,Attributes an outcome to a positive contributing cause or enabling condition.,thanks to|owing to|on account of
+t2.causality.just.007,just.specifies_the,2,causality.just,"Specifies the internal drive, desire, or motivation behind an action.",motivated by|driven by|out of a desire to
+t2.causality.just.008,just.indicates_a,2,causality.just,Indicates a factor that was present but overcome for the result to occur.,despite|in spite of|regardless of|nevertheless
+t2.causality.just.009,just.specifies_a,2,causality.just,Specifies a cause that made an action more difficult or prevented a better outcome.,hindered by|hampered by|impeded by|but for the obstacle of
+t2.causality.just.010,just.specifies_the,2,causality.just,"Specifies the tool, method, or instrument used to achieve a result.",by means of|via|through|using
+t2.causality.just.011,just.cites_a,2,causality.just,"Cites a rule, policy, or principle as the reason for an action.",as per|in accordance with|by definition|as mandated by
+t2.causality.just.012,just.assigns_the,2,causality.just,Assigns the origin or cause of something to a specific source or entity.,attributed to|credited with|blamed on|ascribed to
+t2.causality.just.013,just.specifies_the,2,causality.just,Specifies the starting point or source from which something developed.,originating from|derived from|stemming from
+t2.causality.just.014,just.suggests_a,2,causality.just,Suggests a likely cause based on indirect evidence; a weaker form of cau001.,implying that|suggesting|which seems to be because
+t2.causality.just.015,just.expresses_the,2,causality.just,Expresses the ultimate end or principle for which an action is done.,for the sake of|in the name of|for the good of
+t2.modifier.intensity.016,intensity.expresses_a,2,modifier.intensity,Expresses a requirement or necessity for an action to be performed.,must|required to|have to|obligated to
+t2.modifier.intensity.017,intensity.expresses_that,2,modifier.intensity,Expresses that an action is allowed or permitted.,may|permitted to|allowed to|can
+t2.modifier.intensity.018,intensity.expresses_that,2,modifier.intensity,Expresses that an action is forbidden or not allowed.,must not|forbidden|not permitted|prohibited
+t2.modifier.intensity.019,intensity.expresses_that,2,modifier.intensity,"Expresses that an action is advised or recommended, but not strictly required.",should|ought to|recommended|advised to
+t2.modifier.intensity.020,intensity.expresses_that,2,modifier.intensity,Expresses that a state or event is possible or could occur.,can be|it is possible that|potentially
+t2.modifier.intensity.021,intensity.expresses_that,2,modifier.intensity,Expresses that a state or action is logically necessary or essential.,is necessary|necessarily|it is essential that
+t2.modifier.intensity.022,intensity.expresses_the,2,modifier.intensity,Expresses the capacity or capability to perform an action.,is able to|capable of|has the ability to
+t2.modifier.intensity.023,intensity.expresses_the,2,modifier.intensity,Expresses the lack of capacity or capability to perform an action.,cannot|unable to|incapable of
+t2.modifier.intensity.024,intensity.expresses_that,2,modifier.intensity,Expresses that there is no requirement for an action to be performed; it is optional.,not required to|optional|exempt from|don't have to
+t2.modifier.intensity.025,intensity.a_weaker,2,modifier.intensity,"A weaker form of recommendation, suggesting a prudent or wise course of action.",advisable|it would be wise to|prudent to
+t2.modifier.intensity.026,intensity.a_forceful,2,modifier.intensity,A forceful recommendation that borders on an obligation due to its benefits or the risks of ignoring it.,highly recommended|strongly advised|it is best to
+t2.modifier.intensity.027,intensity.an_informal,2,modifier.intensity,"An informal or implicit granting of permission, often used to encourage an action.",feel free to|don't hesitate to|go ahead and
+t2.modifier.intensity.028,intensity.expresses_a,2,modifier.intensity,Expresses a conclusion that is necessarily true based on available evidence.,must be|it has to be|that must mean
+t2.modifier.intensity.029,intensity.expresses_a,2,modifier.intensity,Expresses a possibility based on speculation or a lack of prohibitive evidence.,could be|might be|it's conceivable that
+t2.modifier.intensity.030,intensity.expresses_that,2,modifier.intensity,Expresses that an action or event has a low probability of occurring.,unlikely to|probably not|doubtful that it will
+t2.modifier.intensity.031,intensity.can_if,2,modifier.intensity,"can... if|able to... provided that|can, as long as",Conditional Ability ('can... if')
+t2.modifier.intensity.032,intensity.would_would,2,modifier.intensity,would|would be|in that case... would,Hypothetical ('would')
+t2.modifier.intensity.033,intensity.would_have,2,modifier.intensity,would have|could have|should have,Counterfactual ('would have')
+t1.task.action.111,action.to_prepare,1,task.action,To prepare a system or process for its first use; to set initial values.,initialize|setup|bootstrap|initiate
+t1.task.action.112,action.to_complete,1,task.action,To complete the last steps of a process and save the result in a permanent state.,finalize|commit|lock in|make permanent
+t1.task.action.113,action.to_return,1,task.action,"To return something to a previous state, undoing changes.",revert|rollback|undo changes|restore previous version
+t1.task.action.114,action.to_cause,1,task.action,To cause two or more things to exist in the same state or occur at the same time.,sync|synchronize|reconcile|match states
+t1.task.action.115,action.to_perform,1,task.action,"To perform an action repeatedly, often with incremental changes.",iterate|loop|repeat|for each
+t1.task.action.116,action.to_begin,1,task.action,To begin again after a pause or interruption.,resume|continue|proceed|un-pause
+t1.task.status.016,status.aspect_in,1,task.status,"Aspect: in a state of waiting for a trigger, input, or decision before proceeding.",pending|awaiting|on hold|waiting for
+t1.task.status.017,status.aspect_in,1,task.status,Aspect: in a state where progress is prevented by an external dependency or obstacle.,blocked|obstructed|impeded|stuck
+t1.task.status.018,status.aspect_formally,1,task.status,Aspect: formally placed in a sequence or holding area to be processed in order.,queued|staged|in the queue|waiting its turn
+t1.logic.reasoning.019,reasoning.connects_two,1,logic.reasoning,"Connects two elements, indicating that both are to be considered together or sequentially.",and|also|plus|as well as
+t1.logic.reasoning.020,reasoning.connects_two,1,logic.reasoning,"Connects two elements, presenting them as alternatives.",or|either|alternatively
+t1.logic.reasoning.021,reasoning.connects_two,1,logic.reasoning,"Connects two elements, introducing a contrast, exception, or contradiction.",but|however|yet|though
+t1.logic.reasoning.022,reasoning.used_to,1,logic.reasoning,"Used to continue a negative statement, connecting a further negative item.",nor
+t1.logic.reasoning.023,reasoning.connects_two,1,logic.reasoning,"Connects two actions or events, indicating that the second follows the first in time or order.",then|next|afterwards|subsequently
+t1.logic.reasoning.024,reasoning.connects_a,1,logic.reasoning,Connects a premise to its direct logical conclusion or result.,so|therefore|thus|hence
+t1.logic.reasoning.025,reasoning.states_that,1,logic.reasoning,States that two propositions are logically equivalent or have the same meaning.,means|is equivalent to|if and only if|iff
+t1.logic.reasoning.026,reasoning.connects_two,1,logic.reasoning,"Connects two alternatives, indicating that one and only one is true.",xor|either/or but not both|one or the other
+t1.logic.reasoning.027,reasoning.connects_two,1,logic.reasoning,"Connects two elements, explicitly allowing for one, the other, or both to be true.",and/or
+t1.logic.reasoning.028,reasoning.introduces_a,1,logic.reasoning,Introduces a more specific or detailed explanation of the preceding statement.,namely|specifically|that is|i.e.
+t1.logic.reasoning.029,reasoning.introduces_a,1,logic.reasoning,"Introduces a statement that emphasizes, confirms, or adds force to the previous one.",in fact|indeed|as a matter of fact|actually
+t1.logic.reasoning.030,reasoning.asserts_that,1,logic.reasoning,Asserts that two entities share similar qualities or characteristics.,like|similar to|akin to|resembles
+t1.logic.reasoning.031,reasoning.asserts_that,1,logic.reasoning,Asserts that two entities have different qualities or characteristics.,unlike|different from|in contrast to
+t1.logic.reasoning.032,reasoning.establishes_an,1,logic.reasoning,Establishes an equivalence of a specific quality between two entities.,as...as|equal to|the same as
+t1.logic.reasoning.033,reasoning.ranks_one,1,logic.reasoning,Ranks one entity as being of a higher quality or value than another.,better than|superior to|surpasses
+t1.logic.reasoning.034,reasoning.ranks_one,1,logic.reasoning,Ranks one entity as being of a lower quality or value than another.,worse than|inferior to|is not as good as
+t1.logic.reasoning.035,reasoning.the_core,1,logic.reasoning,"The core relational operator used for direct comparison of adjectives (e.g., faster than, smaller than).",than
+t1.logic.reasoning.036,reasoning.expresses_a,1,logic.reasoning,Expresses a subjective preference for one entity over another.,prefer...over|rather than|instead of
+t1.logic.reasoning.037,reasoning.identifies_an,1,logic.reasoning,Identifies an entity as having the highest degree of a quality among a set.,best|most|highest|greatest|top
+t1.logic.reasoning.038,reasoning.identifies_an,1,logic.reasoning,Identifies an entity as having the lowest degree of a quality among a set.,worst|least|lowest|bottom
+t1.logic.reasoning.039,reasoning.asserts_that,1,logic.reasoning,Asserts that two entities are perfectly identical or equivalent.,exactly the same as|identical to|perfect match
+t1.logic.reasoning.040,reasoning.states_that,1,logic.reasoning,"States that two entities are nearly, but not exactly, the same or equal.",approximately|about the same as|nearly|close to
+t1.logic.reasoning.041,reasoning.expresses_that,1,logic.reasoning,Expresses that two quantities or qualities vary in relation to each other.,proportional to|in proportion with|scales with
+t1.logic.reasoning.042,reasoning.expresses_that,1,logic.reasoning,Expresses that two quantities or qualities are out of scale with each other.,disproportionate to|out of proportion with|not to scale
+t1.logic.reasoning.043,reasoning.explicitly_states,1,logic.reasoning,Explicitly states that two entities cannot be meaningfully compared.,incomparable|cannot be compared|apples and oranges
+t1.task.action.117,action.indicates_an,1,task.action,Indicates an action is performed at a high speed.,quickly|rapidly|swiftly|fast
+t1.task.action.118,action.indicates_an,1,task.action,Indicates an action is performed at a low speed.,slowly|gradually|leisurely|unhurriedly
+t1.task.action.119,action.indicates_an,1,task.action,"Indicates an action is performed with care, caution, and attention to detail.",carefully|cautiously|meticulously|with care
+t1.task.action.120,action.indicates_an,1,task.action,Indicates an action is performed without sufficient attention or care.,carelessly|hastily|recklessly|haphazardly
+t1.task.action.121,action.indicates_an,1,task.action,"Indicates an action is performed with a soft, mild, or light touch.",gently|softly|lightly|mildly
+t1.task.action.122,action.indicates_an,1,task.action,"Indicates an action is performed with strength, force, or intensity.",forcefully|strongly|hard|vigorously
+t1.task.action.123,action.indicates_an,1,task.action,Indicates an action (often communicative) is performed in a clear and understandable way.,clearly|explicitly|plainly|unambiguously
+t1.task.action.124,action.indicates_an,1,task.action,"Indicates an action is performed quietly, secretly, or without being noticed.",secretly|quietly|silently|stealthily
+t1.task.action.125,action.indicates_an,1,task.action,"Indicates an action is performed automatically or systematically, without direct manual intervention.",automatically|programmatically|systematically
+t1.task.action.126,action.indicates_an,1,task.action,"Indicates an action is performed by a person, directly by hand.",manually|by hand|by a person
+t1.task.action.127,action.indicates_an,1,task.action,Indicates an action is performed without a clear method or in a random order.,randomly|haphazardly|without order|arbitrarily
+t1.task.action.128,action.indicates_an,1,task.action,"Indicates an action is performed directly, without intermediaries or indirection.",directly|straight|without delay
+t1.task.action.129,action.indicates_an,1,task.action,Indicates an action is performed with little to no difficulty.,easily|effortlessly|with ease|simply
+t1.task.action.130,action.indicates_an,1,task.action,Indicates an action is performed with great effort or difficulty.,with difficulty|laboriously|arduously|the hard way
+t1.task.action.131,action.indicates_an,1,task.action,"Indicates an action is performed in a polite, courteous, or respectful manner.",politely|courteously|respectfully
+t1.task.action.132,action.indicates_an,1,task.action,"Indicates an action is performed in a rude, abrupt, or impolite manner.",rudely|abruptly|impolitely|bluntly
+t1.task.action.133,action.indicates_an,1,task.action,Indicates an action is performed in a formal or official capacity.,formally|officially|ceremoniously
+t1.task.action.134,action.indicates_an,1,task.action,Indicates an action is performed in a casual or informal manner.,casually|informally|unofficially
+t1.task.action.135,action.indicates_an,1,task.action,Indicates an action is performed to its full extent.,completely|fully|thoroughly|entirely
+t1.task.action.136,action.indicates_an,1,task.action,"Indicates an action is performed in part, but not to its full extent.",partially|in part|incompletely
+t1.task.action.137,action.indicates_an,1,task.action,Indicates an action is performed deliberately or on purpose.,intentionally|deliberately|on purpose|knowingly
+t1.task.action.138,action.indicates_an,1,task.action,Indicates an action is performed by chance or by mistake.,accidentally|unintentionally|by mistake|inadvertently
+t1.agent.identity.042,identity.to_perceive,1,agent.identity,To perceive something with the eyes or through sight.,see|look|watch|view|observe
+t1.agent.identity.043,identity.to_perceive,1,agent.identity,To perceive sound with the ears.,hear|listen|eavesdrop|overhear
+t1.agent.identity.044,identity.to_perceive,1,agent.identity,To perceive something through physical contact or sensation.,feel|touch|handle|sense contact
+t1.agent.identity.045,identity.to_perceive,1,agent.identity,To perceive an odor or scent with the nose.,smell|sniff|scent|get a whiff of
+t1.agent.identity.046,identity.to_perceive,1,agent.identity,To perceive the flavor of something with the tongue.,taste|savor|sample|flavor of
+t1.agent.identity.047,identity.to_become,1,agent.identity,To become conscious of something through observation or sensory input.,notice|perceive|spot|become aware of
+t1.agent.identity.048,identity.to_give,1,agent.identity,To give the impression of being in a certain state or having a certain quality.,seems|appears to be|looks like|comes across as
+t1.agent.identity.049,identity.describes_something,1,agent.identity,Describes something that cannot be sensed or noticed.,imperceptible|unseen|unheard|unnoticeable
+t1.agent.identity.050,identity.to_see,1,agent.identity,To see something briefly or partially.,glimpse|catch a glimpse of|briefly see
+t1.agent.identity.051,identity.to_look,1,agent.identity,"To look at something fixedly and intently, for a prolonged period.",stare|gaze|fixate on|watch intently
+t1.agent.identity.052,identity.to_look,1,agent.identity,To look at all parts of something carefully in order to detect a particular feature.,scan|survey|look over|examine visually
+t1.agent.identity.053,identity.to_identify,1,agent.identity,To identify someone or something from having encountered them before; to know again.,recognize|identify|know it's them/that
+t1.agent.identity.054,identity.to_fail,1,agent.identity,To fail to hear a person's words correctly.,mishear|misunderstand what was said
+t1.agent.identity.055,identity.to_feel,1,agent.identity,To feel a physical sensation originating from inside the body.,"feel (dizzy, nauseous, pain)|my stomach dropped|ache"
+t1.agent.identity.056,identity.to_have,1,agent.identity,To have a feeling or impression about a situation without logical evidence.,"sense (a mood, danger)|intuit|get a vibe|have a gut feeling"
+t1.agent.identity.057,identity.the_act,1,agent.identity,The act of perceiving something in a way that is not in accordance with reality.,misperceive|see an illusion|seeing things|hearing things
+t2.math.quantity.106,quantity.a_general,2,math.quantity,A general-purpose intensifier for qualities and emotions.,very|extremely|highly|a lot|greatly
+t2.math.quantity.107,quantity.indicates_a,2,math.quantity,Indicates a medium or fair level of a quality.,moderately|somewhat|fairly|quite
+t2.math.quantity.108,quantity.a_general,2,math.quantity,A general-purpose diminisher for qualities and emotions.,slightly|a little bit|a bit|not very
+t2.modifier.intensity.034,intensity.the_attribute,2,modifier.intensity,The attribute of being consistently good in quality or performance; able to be trusted.,reliability|consistency|dependability|stability
+t1.agent.identity.058,identity.an_entity,1,agent.identity,An entity representing a detailed proposal or method for doing something.,plan|strategy|approach|initiative|roadmap
+t1.agent.identity.059,identity.an_entity,1,agent.identity,An entity representing a plan or action put forward for consideration.,proposal|suggestion|recommendation|offer|motion
+t2.object.structure.135,structure.an_audible,2,object.structure,"An audible exhalation expressing sadness, weariness, relief, or frustration.",*sigh*|(deep breath)|ugh
+t2.object.structure.136,structure.a_gesture,2,object.structure,"A gesture indicating doubt, ignorance, or indifference.",*shrug*|¯\\_(ツ)_/¯|I dunno
+t2.object.structure.137,structure.a_gesture,2,object.structure,"A gesture of the head indicating agreement, affirmation, or acknowledgment.",*nod*|(head nod)|mm-hmm
+t2.object.structure.138,structure.a_gesture,2,object.structure,"A gesture of the head indicating disagreement, refusal, or disapproval.",*shakes head*|nuh-uh|(head shake)
+t2.object.structure.139,structure.a_gesture,2,object.structure,"A gesture indicating disbelief, annoyance, or contempt.",*eye roll*|(rolls eyes)
+t2.object.structure.140,structure.a_vocal,2,object.structure,A vocal expression of amusement or mirth.,*laughs*|lol|haha|lmao
+t2.object.structure.141,structure.a_pause,2,object.structure,"A pause in speech or writing, often indicating hesitation, thought, or an unfinished idea.",...|hmm|(pause)|uhm
+t2.object.structure.142,structure.a_gesture,2,object.structure,"A gesture or emoji indicating contemplation, skepticism, or deep thought.",🤔|*thinking*|hmmm
+t2.object.structure.143,structure.a_gesture,2,object.structure,"A gesture of approval, agreement, or confirmation.",👍|*thumbs up*|sounds good
+t2.object.structure.144,structure.a_gesture,2,object.structure,"A gesture indicating a joke, secret, or flirtation.",*wink*|;)|😉
+t2.object.structure.145,structure.a_gesture,2,object.structure,"A gesture of frustration, disbelief, or embarrassment.",*facepalm*|🤦|smh
+t2.object.structure.146,structure.a_gesture,2,object.structure,"A gesture of approval, praise, or celebration.",*claps*|👏|bravo|applause
+t2.object.structure.147,structure.an_expression,2,object.structure,"An expression of love, affection, or strong approval.",*heart*|<3|❤️|love that
+t2.object.structure.148,structure.an_expression,2,object.structure,An expression of joy or celebration for an event or achievement.,*celebrates*|🎉|🥳|hooray
+t2.object.structure.149,structure.a_sharp,2,object.structure,"A sharp intake of breath indicating surprise, shock, or alarm.",*gasp*|(sharp intake of breath)
+t2.object.structure.150,structure.a_low,2,object.structure,"A low sound of pain, displeasure, or disapproval.",*groan*|(grumbles)|argh
+t2.object.structure.151,structure.a_clicking,2,object.structure,A clicking sound with the tongue to express disapproval or sympathy.,*tsk*|(clicks tongue)|tut-tut
+t2.object.structure.152,structure.the_act,2,object.structure,"The act of clearing one's throat to get attention, express awkwardness, or signal a correction.",*ahem*|(clears throat)
+t2.object.structure.153,structure.a_gesture,2,object.structure,"A gesture of respect, acknowledgment, or farewell, often formal or military-style.",*salute*|o7
+t2.object.structure.154,structure.a_gesture,2,object.structure,A gesture of greeting or farewell.,*waves*|👋
+t2.object.structure.155,structure.a_noticeable,2,object.structure,A noticeable and uncomfortable pause in a conversation.,*crickets*|(awkward silence)
+t2.object.structure.156,structure.speech_that,2,object.structure,"Speech that is low, indistinct, and difficult to understand.",*mumbles*|(inaudible)|...

@@ -1,0 +1,53 @@
+﻿# SIGS v2.0 Technical Specification
+
+
+## 1. Core Architecture: Semantic Tiers
+The system has moved from flat, arbitrary codes (e.g., 'agr001') to a tiered, semantic structure. This allows the Neural Network to leverage pre-trained language understanding.
+
+
+### Tier 1: Primary Tokens (The "Anchor")
+These tokens define the core subject or operation.
+* Format: t1.{category}.{id}
+* Categories:
+  - agent.identity     (Who: User, AI, System)
+  - task.action        (Do: Start, Stop, Run)
+  - comm.intent        (Say: Agree, Deny, Query)
+  - logic.reasoning    (If/Then, And/Or)
+  - data.flow          (Input, Output)
+
+
+### Tier 2: Secondary Tokens (The "Modifier")
+These tokens attach to Tier 1 tokens to add context.
+* Format: t2.{category}.{id}
+* Categories:
+  - time.modifier      (When: Tomorrow, Now, Later)
+  - spatial.position   (Where: Local, Cloud, Internal)
+  - modifier.intensity (How much: High, Low)
+  - object.structure   (What: File, Link, Code)
+
+
+## 2. Grammar Rules (v2.0)
+The AI is trained to output atomic units or composite pairs.
+
+
+Rule A: Atomic Output
+[Tier 1 Token]
+Example: "I agree" -> t1.comm.intent.006
+
+
+Rule B: Composite Output (Action + Context)
+[Tier 1 Token] + [Tier 2 Token]
+Example: "I cannot (Intent) tomorrow (Time)" 
+Result:  t1.comm.intent.196 + t2.time.modifier.007
+
+
+## 3. Data Source
+* Master File: Data/SIGS_2.0_Master_Lexicon.csv
+* Total Definitions: 1,040
+* Logic: The 'wire_token' column is the Source of Truth. The 'label' column is legacy metadata.
+
+
+## 4. Model Training
+* Base Model: google/flan-t5-base
+* Training Strategy: "Unleashed" (Full dictionary access)
+* Loss Rate: ~0.03 (High Confidence)
